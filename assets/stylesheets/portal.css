@@ -1,0 +1,59 @@
+.md-typeset .status-badge {
+  display: inline-block;
+  padding: 0.12rem 0.55rem;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.025em;
+  line-height: 1.5;
+  vertical-align: middle;
+}
+
+.md-typeset .status-draft {
+  color: #624500;
+  background: #fff2cc;
+  border-color: #946200;
+}
+
+.md-typeset .status-approved {
+  color: #124a2e;
+  background: #d9f2e3;
+  border-color: #287348;
+}
+
+.md-typeset .status-deprecated {
+  color: #334155;
+  background: #e2e8f0;
+  border-color: #64748b;
+}
+
+.md-typeset .status-retired {
+  color: #672626;
+  background: #fbe4e4;
+  border-color: #9c3d3d;
+}
+
+[data-md-color-scheme="slate"] .md-typeset .status-draft {
+  color: #ffe3a0;
+  background: #4d3a14;
+  border-color: #c99a3b;
+}
+
+[data-md-color-scheme="slate"] .md-typeset .status-approved {
+  color: #a9e8c1;
+  background: #173a28;
+  border-color: #4a9b69;
+}
+
+[data-md-color-scheme="slate"] .md-typeset .status-deprecated {
+  color: #d3dce8;
+  background: #303b4b;
+  border-color: #8291a5;
+}
+
+[data-md-color-scheme="slate"] .md-typeset .status-retired {
+  color: #ffc1c1;
+  background: #4b2424;
+  border-color: #bd6767;
+}
