@@ -1,0 +1,4714 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Draft, model-driven business architecture for financial index and benchmark management.">
+      
+      
+      
+        <link rel="canonical" href="https://unpaidbear.github.io/enterprise-data-portal-index/generated/logical-model/">
+      
+      
+        <link rel="prev" href="../diagrams/">
+      
+      
+        <link rel="next" href="../logical-erd/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Logical information model - Financial Index Management Architecture Portal</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/portal.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#logical-information-model" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Financial Index Management Architecture Portal" class="md-header__button md-logo" aria-label="Financial Index Management Architecture Portal" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Financial Index Management Architecture Portal
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Logical information model
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Financial Index Management Architecture Portal" class="md-nav__button md-logo" aria-label="Financial Index Management Architecture Portal" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Financial Index Management Architecture Portal
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Discover
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Discover
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../glossary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Business glossary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_2" id="__nav_2_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Concepts
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Concepts
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts/overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts/party/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Party
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts/person/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Person
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts/organisation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Organisation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts/party-role/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Party Role
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts/party-role-type/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Party Role Type
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts/financial-instrument/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Financial Instrument
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts/currency/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Currency
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts/market/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Market
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts/trading-venue/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Trading Venue
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Index
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts/index-methodology/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Index Methodology
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts/index-composition/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Index Composition
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts/index-constituent/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Index Constituent
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts/constituent-eligibility/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Constituent Eligibility
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts/index-valuation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Index Valuation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts/index-constituent-valuation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Index Constituent Valuation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts/rebalancing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rebalancing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts/reconstitution/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reconstitution
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts/corporate-action/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Corporate Action
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ontology/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Business ontology
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../diagrams/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Subject-area diagrams
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Logical information model
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Logical information model
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#temporal-conventions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Temporal conventions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#entities-and-grain" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Entities and grain
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Entities and grain">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#party" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Party
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#party-role" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Party Role
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#index" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Index
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#index-definition-version" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Index Definition Version
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#index-provider-assignment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Index Provider Assignment
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#financial-instrument" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Financial Instrument
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#financial-instrument-identifier" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Financial Instrument Identifier
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#financial-instrument-definition-version" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Financial Instrument Definition Version
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#currency" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Currency
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#market" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Market
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#trading-venue" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Trading Venue
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#instrument-trading-venue" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Instrument Trading Venue
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#index-methodology" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Index Methodology
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#index-methodology-version" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Index Methodology Version
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#index-methodology-application" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Index Methodology Application
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#constituent-eligibility-assessment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Constituent Eligibility Assessment
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#index-composition-version" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Index Composition Version
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#index-constituent" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Index Constituent
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#index-valuation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Index Valuation
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#index-constituent-valuation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Index Constituent Valuation
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#rebalancing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Rebalancing
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#reconstitution" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reconstitution
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#corporate-action" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Corporate Action
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#corporate-action-instrument" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Corporate Action Instrument
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#relationships-and-join-keys" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Relationships and join keys
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#prescribed-and-observed-facts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Prescribed and observed facts
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#assumptions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Assumptions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#open-questions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Open questions
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../logical-erd/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Logical entity relationships
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_7" id="__nav_2_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data products
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Data products
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../data-products/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Catalogue
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../data-products/future-index-composition/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Future Index Composition
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../data-products/index-composition-eod/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Index Composition EOD
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../data-products/index-constituent-eod/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Index Constituent EOD
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../data-products/index-constituent-valuation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Index Constituent Valuation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../data-products/index-reference/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Index Reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../data-products/index-temporal-history/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Index Temporal History
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../data-products/index-valuation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Index Valuation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Governance
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Governance
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ownership/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ownership and stewardship
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Architecture decisions
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Architecture decisions
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../decisions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Register
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../decisions/ADR-0001-model-as-code/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-0001: Model as Code
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../decisions/ADR-0002-stable-urn-identifiers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-0002: Stable URN Identifiers
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../decisions/ADR-0003-independent-artefact-and-ontology-release-versioning/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-0003: Independent Artefact and Ontology Release Versioning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../decisions/ADR-0004-party-and-party-role-modelling-pattern/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-0004: Party and Party Role Modelling Pattern
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../decisions/ADR-0005-recipe-component-modelling-pattern/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-0005: Recipe Component Modelling Pattern
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../decisions/ADR-0006-federated-business-ownership/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-0006: Federated Business Ownership
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../decisions/ADR-0007-git-based-governance-and-approval/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-0007: Git-Based Governance and Approval
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../decisions/ADR-0008-valid-and-transaction-temporal-modelling/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-0008: Valid and Transaction Temporal Modelling
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../decisions/ADR-0009-prescribed-and-observed-business-states/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-0009: Prescribed and Observed Business States
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../decisions/ADR-0010-composition-and-component-modelling-pattern/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-0010: Composition and Component Modelling Pattern
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../decisions/ADR-0011-consumer-oriented-data-products/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-0011: Consumer-Oriented Data Products — Serve the Many and the Few
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Architecture standards
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Architecture standards
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../standards/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../standards/identifier-conventions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Identifier Conventions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../standards/ontology-modelling/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ontology Modelling Standard
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../standards/versioning-policy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ontology Versioning Policy
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reference
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Reference
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../release/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ontology release
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../assurance-validation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Assurance and validation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#temporal-conventions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Temporal conventions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#entities-and-grain" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Entities and grain
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Entities and grain">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#party" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Party
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#party-role" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Party Role
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#index" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Index
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#index-definition-version" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Index Definition Version
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#index-provider-assignment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Index Provider Assignment
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#financial-instrument" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Financial Instrument
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#financial-instrument-identifier" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Financial Instrument Identifier
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#financial-instrument-definition-version" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Financial Instrument Definition Version
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#currency" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Currency
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#market" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Market
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#trading-venue" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Trading Venue
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#instrument-trading-venue" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Instrument Trading Venue
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#index-methodology" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Index Methodology
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#index-methodology-version" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Index Methodology Version
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#index-methodology-application" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Index Methodology Application
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#constituent-eligibility-assessment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Constituent Eligibility Assessment
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#index-composition-version" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Index Composition Version
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#index-constituent" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Index Constituent
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#index-valuation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Index Valuation
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#index-constituent-valuation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Index Constituent Valuation
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#rebalancing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Rebalancing
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#reconstitution" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reconstitution
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#corporate-action" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Corporate Action
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#corporate-action-instrument" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Corporate Action Instrument
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#relationships-and-join-keys" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Relationships and join keys
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#prescribed-and-observed-facts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Prescribed and observed facts
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#assumptions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Assumptions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#open-questions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Open questions
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<!-- Generated by generators/generate_docs.py; do not edit. -->
+
+<h1 id="logical-information-model">Logical information model</h1>
+<p>This draft logical model is generated from
+<code>models/financial-index-logical-model.yaml</code>. It defines business grains and
+joinable identifiers without selecting a physical storage technology.</p>
+<h2 id="temporal-conventions">Temporal conventions</h2>
+<table>
+<thead>
+<tr>
+<th>Dimension</th>
+<th>Convention</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Valid time</td>
+<td>valid_from is inclusive and valid_to is exclusive. A logically open valid_to means no end is specified; physical high-value timestamp sentinel and precision require approval. Future-effective facts are permitted.</td>
+</tr>
+<tr>
+<td>Transaction time</td>
+<td>recorded_from is inclusive and recorded_to is exclusive. Corrections create new transaction-time records and retain prior records. Current transaction knowledge is distinct from current business-effective state.</td>
+</tr>
+<tr>
+<td>Identity roles</td>
+<td>Persistent business identity, business-effective version identity and transaction-time record identity are distinct. Natural business keys are used for joins; a physical transaction_record_id is not a business key.</td>
+</tr>
+<tr>
+<td>Temporal access patterns</td>
+<td>As-is uses current transaction knowledge and the interval containing now. As-of uses current transaction knowledge and the interval containing a requested business time. To-be selects prescribed future-effective current knowledge. As-was uses both a requested business time and a transaction-time interval containing the requested historical knowledge time.</td>
+</tr>
+<tr>
+<td>Physical transaction record pattern</td>
+<td>A physical implementation may use a documented high-value exclusive end timestamp, transaction_record_id for each recorded version and an explicit is_current_transaction_record indicator. The indicator describes current knowledge, not current business effectiveness. These are not logical business identifiers or technology choices.</td>
+</tr>
+<tr>
+<td>Temporal inheritance</td>
+<td>Constituent membership and prescribed quantities inherit valid time from index_composition_version. Corrections preserve consistent as-was composition snapshots by recording the parent and complete child set atomically at a shared transaction-time boundary.</td>
+</tr>
+<tr>
+<td>Announcement time</td>
+<td>announcement_published_at and announcement_received_at record distinct events. Neither is business-effective time or transaction time.</td>
+</tr>
+<tr>
+<td>Approval time</td>
+<td>approved_at records the applicable business approval event and evidence; it is distinct from announcement, valid and transaction time.</td>
+</tr>
+<tr>
+<td>Ontology versioning</td>
+<td>Ontology artefact_version and ontology_release_version do not represent business entity identity, business-effective version identity, transaction record identity or effective time.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="entities-and-grain">Entities and grain</h2>
+<h3 id="party">Party</h3>
+<p><strong>Ontology concept:</strong> <a href="../concepts/party/">Party</a></p>
+<p><strong>Retained business identifier:</strong> <code>party_id</code><strong>Declared business key:</strong> <code>party_id</code>
+One persistent person or organisation business identity.</p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Type</th>
+<th style="text-align: right;">Required</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>party_id</code></td>
+<td>business_identifier</td>
+<td style="text-align: right;">Yes</td>
+<td>Stable enterprise Party identifier.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="party-role">Party Role</h3>
+<p><strong>Ontology concept:</strong> <a href="../concepts/party-role/">Party Role</a></p>
+<p><strong>Retained business identifier:</strong> <code>party_role_id</code><strong>Declared business key:</strong> <code>party_role_id</code>
+One Party's contextual role instance.</p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Type</th>
+<th style="text-align: right;">Required</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>party_role_id</code></td>
+<td>business_identifier</td>
+<td style="text-align: right;">Yes</td>
+<td>Stable identifier for the Party Role instance.</td>
+</tr>
+<tr>
+<td><code>party_id</code></td>
+<td>reference</td>
+<td style="text-align: right;">Yes</td>
+<td>Party holding this role.</td>
+</tr>
+<tr>
+<td><code>party_role_type</code></td>
+<td>enum</td>
+<td style="text-align: right;">Yes</td>
+<td>Governed role type; Index Provider is an initial value.</td>
+</tr>
+<tr>
+<td><code>valid_from</code></td>
+<td>datetime</td>
+<td style="text-align: right;">Yes</td>
+<td>Inclusive business-effective start.</td>
+</tr>
+<tr>
+<td><code>valid_to</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Exclusive business-effective end.</td>
+</tr>
+<tr>
+<td><code>recorded_from</code></td>
+<td>datetime</td>
+<td style="text-align: right;">Yes</td>
+<td>Inclusive transaction-time start.</td>
+</tr>
+<tr>
+<td><code>recorded_to</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Exclusive transaction-time end.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="index">Index</h3>
+<p><strong>Ontology concept:</strong> <a href="../concepts/">Index</a></p>
+<p><strong>Retained business identifier:</strong> <code>index_id</code><strong>Declared business key:</strong> <code>index_id</code>
+One persistent Index business identity.</p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Type</th>
+<th style="text-align: right;">Required</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>index_id</code></td>
+<td>business_identifier</td>
+<td style="text-align: right;">Yes</td>
+<td>Stable enterprise Index identifier.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="index-definition-version">Index Definition Version</h3>
+<p><strong>Ontology concept:</strong> <a href="../concepts/">Index</a></p>
+<p><strong>Retained business identifier:</strong> <code>index_definition_version_id</code><strong>Declared business key:</strong> <code>index_id + index_name + valid_from</code>
+One business-effective and transaction-time version of an Index definition.</p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Type</th>
+<th style="text-align: right;">Required</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>index_definition_version_id</code></td>
+<td>business_identifier</td>
+<td style="text-align: right;">Yes</td>
+<td>Stable identifier for this Index definition version.</td>
+</tr>
+<tr>
+<td><code>index_id</code></td>
+<td>reference</td>
+<td style="text-align: right;">Yes</td>
+<td>Persistent Index identity.</td>
+</tr>
+<tr>
+<td><code>index_name</code></td>
+<td>string</td>
+<td style="text-align: right;">Yes</td>
+<td>Business name in this definition version.</td>
+</tr>
+<tr>
+<td><code>valid_from</code></td>
+<td>datetime</td>
+<td style="text-align: right;">Yes</td>
+<td>Inclusive business-effective start.</td>
+</tr>
+<tr>
+<td><code>valid_to</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Exclusive business-effective end.</td>
+</tr>
+<tr>
+<td><code>recorded_from</code></td>
+<td>datetime</td>
+<td style="text-align: right;">Yes</td>
+<td>Inclusive transaction-time start.</td>
+</tr>
+<tr>
+<td><code>recorded_to</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Exclusive transaction-time end.</td>
+</tr>
+<tr>
+<td><code>announcement_published_at</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Time the announcement was published by its source.</td>
+</tr>
+<tr>
+<td><code>announcement_received_at</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Time the enterprise received the announcement.</td>
+</tr>
+<tr>
+<td><code>approved_at</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Approval time where applicable.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="index-provider-assignment">Index Provider Assignment</h3>
+<p><strong>Ontology concept:</strong> <a href="../concepts/">Index</a></p>
+<p><strong>Retained business identifier:</strong> <code>provider_assignment_id</code><strong>Declared business key:</strong> <code>index_id + party_role_id + valid_from</code>
+One Party Role's provider assignment to an Index over a known period.</p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Type</th>
+<th style="text-align: right;">Required</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>provider_assignment_id</code></td>
+<td>business_identifier</td>
+<td style="text-align: right;">Yes</td>
+<td>Stable identifier for this provider assignment.</td>
+</tr>
+<tr>
+<td><code>index_id</code></td>
+<td>reference</td>
+<td style="text-align: right;">Yes</td>
+<td>Index receiving the provider role.</td>
+</tr>
+<tr>
+<td><code>party_role_id</code></td>
+<td>reference</td>
+<td style="text-align: right;">Yes</td>
+<td>Party Role instance of type Index Provider.</td>
+</tr>
+<tr>
+<td><code>valid_from</code></td>
+<td>datetime</td>
+<td style="text-align: right;">Yes</td>
+<td>Inclusive business-effective start.</td>
+</tr>
+<tr>
+<td><code>valid_to</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Exclusive business-effective end.</td>
+</tr>
+<tr>
+<td><code>recorded_from</code></td>
+<td>datetime</td>
+<td style="text-align: right;">Yes</td>
+<td>Inclusive transaction-time start.</td>
+</tr>
+<tr>
+<td><code>recorded_to</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Exclusive transaction-time end.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="financial-instrument">Financial Instrument</h3>
+<p><strong>Ontology concept:</strong> <a href="../concepts/financial-instrument/">Financial Instrument</a></p>
+<p><strong>Retained business identifier:</strong> <code>financial_instrument_id</code><strong>Declared business key:</strong> <code>financial_instrument_id</code>
+One persistent Financial Instrument business identity.</p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Type</th>
+<th style="text-align: right;">Required</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>financial_instrument_id</code></td>
+<td>business_identifier</td>
+<td style="text-align: right;">Yes</td>
+<td>Stable enterprise Financial Instrument identifier.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="financial-instrument-identifier">Financial Instrument Identifier</h3>
+<p><strong>Ontology concept:</strong> <a href="../concepts/financial-instrument/">Financial Instrument</a></p>
+<p><strong>Retained business identifier:</strong> <code>instrument_identifier_id</code><strong>Declared business key:</strong> <code>financial_instrument_id + identifier_scheme + identifier_value + valid_from</code>
+One external identifier assignment to a Financial Instrument for a validity period.</p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Type</th>
+<th style="text-align: right;">Required</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>instrument_identifier_id</code></td>
+<td>business_identifier</td>
+<td style="text-align: right;">Yes</td>
+<td>Stable identifier for this identifier assignment.</td>
+</tr>
+<tr>
+<td><code>financial_instrument_id</code></td>
+<td>reference</td>
+<td style="text-align: right;">Yes</td>
+<td>Identified Financial Instrument.</td>
+</tr>
+<tr>
+<td><code>identifier_scheme</code></td>
+<td>string</td>
+<td style="text-align: right;">Yes</td>
+<td>Identifier scheme or namespace.</td>
+</tr>
+<tr>
+<td><code>identifier_value</code></td>
+<td>string</td>
+<td style="text-align: right;">Yes</td>
+<td>Identifier value within its scheme.</td>
+</tr>
+<tr>
+<td><code>identifier_issuer</code></td>
+<td>string</td>
+<td style="text-align: right;">No</td>
+<td>Issuer or authoritative source where applicable.</td>
+</tr>
+<tr>
+<td><code>valid_from</code></td>
+<td>datetime</td>
+<td style="text-align: right;">Yes</td>
+<td>Inclusive identifier-validity start.</td>
+</tr>
+<tr>
+<td><code>valid_to</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Exclusive identifier-validity end.</td>
+</tr>
+<tr>
+<td><code>recorded_from</code></td>
+<td>datetime</td>
+<td style="text-align: right;">Yes</td>
+<td>Inclusive transaction-time start.</td>
+</tr>
+<tr>
+<td><code>recorded_to</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Exclusive transaction-time end.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="financial-instrument-definition-version">Financial Instrument Definition Version</h3>
+<p><strong>Ontology concept:</strong> <a href="../concepts/financial-instrument/">Financial Instrument</a></p>
+<p><strong>Retained business identifier:</strong> <code>instrument_definition_version_id</code><strong>Declared business key:</strong> <code>instrument_definition_version_id</code>
+One business-effective and transaction-time description of a Financial Instrument.</p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Type</th>
+<th style="text-align: right;">Required</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>instrument_definition_version_id</code></td>
+<td>business_identifier</td>
+<td style="text-align: right;">Yes</td>
+<td>Stable identifier for this instrument definition version.</td>
+</tr>
+<tr>
+<td><code>financial_instrument_id</code></td>
+<td>reference</td>
+<td style="text-align: right;">Yes</td>
+<td>Persistent Financial Instrument identity.</td>
+</tr>
+<tr>
+<td><code>instrument_name</code></td>
+<td>string</td>
+<td style="text-align: right;">No</td>
+<td>Business name applicable to this version.</td>
+</tr>
+<tr>
+<td><code>currency_id</code></td>
+<td>reference</td>
+<td style="text-align: right;">No</td>
+<td>Denomination Currency where applicable.</td>
+</tr>
+<tr>
+<td><code>valid_from</code></td>
+<td>datetime</td>
+<td style="text-align: right;">Yes</td>
+<td>Inclusive business-effective start.</td>
+</tr>
+<tr>
+<td><code>valid_to</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Exclusive business-effective end.</td>
+</tr>
+<tr>
+<td><code>recorded_from</code></td>
+<td>datetime</td>
+<td style="text-align: right;">Yes</td>
+<td>Inclusive transaction-time start.</td>
+</tr>
+<tr>
+<td><code>recorded_to</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Exclusive transaction-time end.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="currency">Currency</h3>
+<p><strong>Ontology concept:</strong> <a href="../concepts/currency/">Currency</a></p>
+<p><strong>Retained business identifier:</strong> <code>currency_id</code><strong>Declared business key:</strong> <code>currency_id</code>
+One governed Currency identity.</p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Type</th>
+<th style="text-align: right;">Required</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>currency_id</code></td>
+<td>business_identifier</td>
+<td style="text-align: right;">Yes</td>
+<td>Stable enterprise Currency identifier.</td>
+</tr>
+<tr>
+<td><code>currency_code</code></td>
+<td>string</td>
+<td style="text-align: right;">Yes</td>
+<td>Currency code under a governed scheme; scheme remains to be approved.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="market">Market</h3>
+<p><strong>Ontology concept:</strong> <a href="../concepts/market/">Market</a></p>
+<p><strong>Retained business identifier:</strong> <code>market_id</code><strong>Declared business key:</strong> <code>market_id</code>
+One governed Market identity.</p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Type</th>
+<th style="text-align: right;">Required</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>market_id</code></td>
+<td>business_identifier</td>
+<td style="text-align: right;">Yes</td>
+<td>Stable enterprise Market identifier.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="trading-venue">Trading Venue</h3>
+<p><strong>Ontology concept:</strong> <a href="../concepts/trading-venue/">Trading Venue</a></p>
+<p><strong>Retained business identifier:</strong> <code>trading_venue_id</code><strong>Declared business key:</strong> <code>trading_venue_id</code>
+One governed Trading Venue identity.</p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Type</th>
+<th style="text-align: right;">Required</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>trading_venue_id</code></td>
+<td>business_identifier</td>
+<td style="text-align: right;">Yes</td>
+<td>Stable enterprise Trading Venue identifier.</td>
+</tr>
+<tr>
+<td><code>market_id</code></td>
+<td>reference</td>
+<td style="text-align: right;">No</td>
+<td>Market context where applicable.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="instrument-trading-venue">Instrument Trading Venue</h3>
+<p><strong>Ontology concept:</strong> <a href="../concepts/financial-instrument/">Financial Instrument</a></p>
+<p><strong>Retained business identifier:</strong> <code>instrument_venue_relationship_id</code><strong>Declared business key:</strong> <code>financial_instrument_id + trading_venue_id + valid_from</code>
+One Financial Instrument's trading relationship with one Trading Venue over a known period.</p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Type</th>
+<th style="text-align: right;">Required</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>instrument_venue_relationship_id</code></td>
+<td>business_identifier</td>
+<td style="text-align: right;">Yes</td>
+<td>Stable identifier for this instrument-to-venue relationship.</td>
+</tr>
+<tr>
+<td><code>financial_instrument_id</code></td>
+<td>reference</td>
+<td style="text-align: right;">Yes</td>
+<td>Financial Instrument traded at the venue.</td>
+</tr>
+<tr>
+<td><code>trading_venue_id</code></td>
+<td>reference</td>
+<td style="text-align: right;">Yes</td>
+<td>Trading Venue where the instrument may be traded.</td>
+</tr>
+<tr>
+<td><code>valid_from</code></td>
+<td>datetime</td>
+<td style="text-align: right;">Yes</td>
+<td>Inclusive business-effective start.</td>
+</tr>
+<tr>
+<td><code>valid_to</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Exclusive business-effective end.</td>
+</tr>
+<tr>
+<td><code>recorded_from</code></td>
+<td>datetime</td>
+<td style="text-align: right;">Yes</td>
+<td>Inclusive transaction-time start.</td>
+</tr>
+<tr>
+<td><code>recorded_to</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Exclusive transaction-time end.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="index-methodology">Index Methodology</h3>
+<p><strong>Ontology concept:</strong> <a href="../concepts/index-methodology/">Index Methodology</a></p>
+<p><strong>Retained business identifier:</strong> <code>methodology_id</code><strong>Declared business key:</strong> <code>methodology_id</code>
+One persistent Index Methodology identity.</p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Type</th>
+<th style="text-align: right;">Required</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>methodology_id</code></td>
+<td>business_identifier</td>
+<td style="text-align: right;">Yes</td>
+<td>Stable enterprise Index Methodology identifier.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="index-methodology-version">Index Methodology Version</h3>
+<p><strong>Ontology concept:</strong> <a href="../concepts/index-methodology/">Index Methodology</a></p>
+<p><strong>Retained business identifier:</strong> <code>methodology_version_id</code><strong>Declared business key:</strong> <code>methodology_id + business_version_label</code>
+One business-effective and transaction-time version of an Index Methodology.</p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Type</th>
+<th style="text-align: right;">Required</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>methodology_version_id</code></td>
+<td>business_identifier</td>
+<td style="text-align: right;">Yes</td>
+<td>Stable identifier for this business methodology version.</td>
+</tr>
+<tr>
+<td><code>methodology_id</code></td>
+<td>reference</td>
+<td style="text-align: right;">Yes</td>
+<td>Persistent Index Methodology identity.</td>
+</tr>
+<tr>
+<td><code>business_version_label</code></td>
+<td>string</td>
+<td style="text-align: right;">Yes</td>
+<td>Business methodology version label, distinct from ontology artefact versions.</td>
+</tr>
+<tr>
+<td><code>valid_from</code></td>
+<td>datetime</td>
+<td style="text-align: right;">Yes</td>
+<td>Inclusive business-effective start.</td>
+</tr>
+<tr>
+<td><code>valid_to</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Exclusive business-effective end.</td>
+</tr>
+<tr>
+<td><code>recorded_from</code></td>
+<td>datetime</td>
+<td style="text-align: right;">Yes</td>
+<td>Inclusive transaction-time start.</td>
+</tr>
+<tr>
+<td><code>recorded_to</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Exclusive transaction-time end.</td>
+</tr>
+<tr>
+<td><code>announcement_published_at</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Time the announcement was published by its source.</td>
+</tr>
+<tr>
+<td><code>announcement_received_at</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Time the enterprise received the announcement.</td>
+</tr>
+<tr>
+<td><code>approved_at</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Approval time where applicable.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="index-methodology-application">Index Methodology Application</h3>
+<p><strong>Ontology concept:</strong> <a href="../concepts/index-methodology/">Index Methodology</a></p>
+<p><strong>Retained business identifier:</strong> <code>methodology_application_id</code><strong>Declared business key:</strong> <code>index_id + methodology_version_id + valid_from</code>
+One methodology version's applicability to one Index over a known period.</p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Type</th>
+<th style="text-align: right;">Required</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>methodology_application_id</code></td>
+<td>business_identifier</td>
+<td style="text-align: right;">Yes</td>
+<td>Stable identifier for this applicability assignment.</td>
+</tr>
+<tr>
+<td><code>index_id</code></td>
+<td>reference</td>
+<td style="text-align: right;">Yes</td>
+<td>Index governed by this methodology version.</td>
+</tr>
+<tr>
+<td><code>methodology_version_id</code></td>
+<td>reference</td>
+<td style="text-align: right;">Yes</td>
+<td>Applicable business methodology version.</td>
+</tr>
+<tr>
+<td><code>valid_from</code></td>
+<td>datetime</td>
+<td style="text-align: right;">Yes</td>
+<td>Inclusive business-effective start.</td>
+</tr>
+<tr>
+<td><code>valid_to</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Exclusive business-effective end.</td>
+</tr>
+<tr>
+<td><code>recorded_from</code></td>
+<td>datetime</td>
+<td style="text-align: right;">Yes</td>
+<td>Inclusive transaction-time start.</td>
+</tr>
+<tr>
+<td><code>recorded_to</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Exclusive transaction-time end.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="constituent-eligibility-assessment">Constituent Eligibility Assessment</h3>
+<p><strong>Ontology concept:</strong> <a href="../concepts/constituent-eligibility/">Constituent Eligibility</a></p>
+<p><strong>Retained business identifier:</strong> <code>eligibility_assessment_id</code><strong>Declared business key:</strong> <code>eligibility_assessment_id</code>
+One eligibility assessment for one Index, instrument, methodology version and assessment instance.</p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Type</th>
+<th style="text-align: right;">Required</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>eligibility_assessment_id</code></td>
+<td>business_identifier</td>
+<td style="text-align: right;">Yes</td>
+<td>Stable identifier for this eligibility assessment.</td>
+</tr>
+<tr>
+<td><code>index_id</code></td>
+<td>reference</td>
+<td style="text-align: right;">Yes</td>
+<td>Index for which eligibility is assessed.</td>
+</tr>
+<tr>
+<td><code>financial_instrument_id</code></td>
+<td>reference</td>
+<td style="text-align: right;">Yes</td>
+<td>Instrument being assessed.</td>
+</tr>
+<tr>
+<td><code>methodology_version_id</code></td>
+<td>reference</td>
+<td style="text-align: right;">Yes</td>
+<td>Methodology version applied.</td>
+</tr>
+<tr>
+<td><code>outcome</code></td>
+<td>enum</td>
+<td style="text-align: right;">Yes</td>
+<td>Governed eligibility outcome; values remain to be approved.</td>
+</tr>
+<tr>
+<td><code>assessed_at</code></td>
+<td>datetime</td>
+<td style="text-align: right;">Yes</td>
+<td>Time the assessment was performed.</td>
+</tr>
+<tr>
+<td><code>valid_from</code></td>
+<td>datetime</td>
+<td style="text-align: right;">Yes</td>
+<td>Inclusive period for which the outcome applies.</td>
+</tr>
+<tr>
+<td><code>valid_to</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Exclusive period end.</td>
+</tr>
+<tr>
+<td><code>recorded_from</code></td>
+<td>datetime</td>
+<td style="text-align: right;">Yes</td>
+<td>Inclusive transaction-time start.</td>
+</tr>
+<tr>
+<td><code>recorded_to</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Exclusive transaction-time end.</td>
+</tr>
+<tr>
+<td><code>assessment_reason</code></td>
+<td>string</td>
+<td style="text-align: right;">No</td>
+<td>Human-readable rationale or governed reason reference.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="index-composition-version">Index Composition Version</h3>
+<p><strong>Ontology concept:</strong> <a href="../concepts/index-composition/">Index Composition</a></p>
+<p><strong>Retained business identifier:</strong> <code>composition_version_id</code><strong>Declared business key:</strong> <code>composition_version_id</code>
+One business-effective prescribed or observed composition version for one Index, with fixed membership and prescribed calculation quantities.</p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Type</th>
+<th style="text-align: right;">Required</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>composition_version_id</code></td>
+<td>business_identifier</td>
+<td style="text-align: right;">Yes</td>
+<td>Stable business-effective version identity, retained across transaction-time corrections.</td>
+</tr>
+<tr>
+<td><code>index_id</code></td>
+<td>reference</td>
+<td style="text-align: right;">Yes</td>
+<td>Persistent Index identity; Index identity is sufficient for the composition domain.</td>
+</tr>
+<tr>
+<td><code>business_version_label</code></td>
+<td>string</td>
+<td style="text-align: right;">Yes</td>
+<td>Business version label, distinct from ontology versions.</td>
+</tr>
+<tr>
+<td><code>composition_basis</code></td>
+<td>enum</td>
+<td style="text-align: right;">Yes</td>
+<td>Composition state</td>
+</tr>
+<tr>
+<td><code>methodology_version_id</code></td>
+<td>reference</td>
+<td style="text-align: right;">No</td>
+<td>Methodology version where applicable.</td>
+</tr>
+<tr>
+<td><code>lifecycle_status</code></td>
+<td>enum</td>
+<td style="text-align: right;">Yes</td>
+<td>Draft, approved, superseded or other approved business state; vocabulary remains to be approved.</td>
+</tr>
+<tr>
+<td><code>valid_from</code></td>
+<td>datetime</td>
+<td style="text-align: right;">Yes</td>
+<td>Inclusive business-effective start, including future-effective starts.</td>
+</tr>
+<tr>
+<td><code>valid_to</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Exclusive business-effective end.</td>
+</tr>
+<tr>
+<td><code>recorded_from</code></td>
+<td>datetime</td>
+<td style="text-align: right;">Yes</td>
+<td>Inclusive transaction-time start.</td>
+</tr>
+<tr>
+<td><code>recorded_to</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Exclusive transaction-time end.</td>
+</tr>
+<tr>
+<td><code>announcement_published_at</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Time the announcement was published by its source.</td>
+</tr>
+<tr>
+<td><code>announcement_received_at</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Time the enterprise received the announcement.</td>
+</tr>
+<tr>
+<td><code>approved_at</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Approval time where applicable.</td>
+</tr>
+<tr>
+<td><code>change_reason</code></td>
+<td>string</td>
+<td style="text-align: right;">No</td>
+<td>Reason for creating this composition version.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="index-constituent">Index Constituent</h3>
+<p><strong>Ontology concept:</strong> <a href="../concepts/index-constituent/">Index Constituent</a></p>
+<p><strong>Declared business key:</strong> <code>composition_version_id + financial_instrument_id</code>
+One Financial Instrument's occurrence in one composition version; uniqueness assumes a single occurrence per instrument in that version.</p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Type</th>
+<th style="text-align: right;">Required</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>composition_version_id</code></td>
+<td>reference</td>
+<td style="text-align: right;">Yes</td>
+<td>Business-effective composition version containing the constituent; also the parent of its inherited valid-time interval.</td>
+</tr>
+<tr>
+<td><code>financial_instrument_id</code></td>
+<td>reference</td>
+<td style="text-align: right;">Yes</td>
+<td>Financial Instrument participating in the composition.</td>
+</tr>
+<tr>
+<td><code>eligibility_assessment_id</code></td>
+<td>reference</td>
+<td style="text-align: right;">No</td>
+<td>Eligibility assessment supporting selection where applicable.</td>
+</tr>
+<tr>
+<td><code>target_weight</code></td>
+<td>decimal</td>
+<td style="text-align: right;">No</td>
+<td>Draft prescribed target proportion under an approval-required denominator, normalization, precision and rounding rule; not an observed weight.</td>
+</tr>
+<tr>
+<td><code>prescribed_calculation_quantity</code></td>
+<td>decimal</td>
+<td style="text-align: right;">No</td>
+<td>Draft prescribed input quantity used by the methodology; unit and basis remain to be approved.</td>
+</tr>
+<tr>
+<td><code>quantity_unit</code></td>
+<td>string</td>
+<td style="text-align: right;">No</td>
+<td>Unit or basis for the prescribed calculation quantity.</td>
+</tr>
+<tr>
+<td><code>recorded_from</code></td>
+<td>datetime</td>
+<td style="text-align: right;">Yes</td>
+<td>Inclusive transaction-time start.</td>
+</tr>
+<tr>
+<td><code>recorded_to</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Exclusive transaction-time end.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="index-valuation">Index Valuation</h3>
+<p><strong>Ontology concept:</strong> <a href="../concepts/index-valuation/">Index Valuation</a></p>
+<p><strong>Retained business identifier:</strong> <code>index_valuation_id</code><strong>Declared business key:</strong> <code>index_valuation_id</code>
+One Index valuation measure for one valuation point and calculation basis.</p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Type</th>
+<th style="text-align: right;">Required</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>index_valuation_id</code></td>
+<td>business_identifier</td>
+<td style="text-align: right;">Yes</td>
+<td>Stable identifier for this Index Valuation.</td>
+</tr>
+<tr>
+<td><code>index_id</code></td>
+<td>reference</td>
+<td style="text-align: right;">Yes</td>
+<td>Index valued.</td>
+</tr>
+<tr>
+<td><code>composition_version_id</code></td>
+<td>reference</td>
+<td style="text-align: right;">No</td>
+<td>Composition version used where applicable.</td>
+</tr>
+<tr>
+<td><code>methodology_version_id</code></td>
+<td>reference</td>
+<td style="text-align: right;">No</td>
+<td>Methodology version applied where applicable.</td>
+</tr>
+<tr>
+<td><code>valuation_at</code></td>
+<td>datetime</td>
+<td style="text-align: right;">Yes</td>
+<td>Valuation point, distinct from record time.</td>
+</tr>
+<tr>
+<td><code>value_measure</code></td>
+<td>string</td>
+<td style="text-align: right;">Yes</td>
+<td>Name of the governed index value measure; vocabulary remains to be approved.</td>
+</tr>
+<tr>
+<td><code>index_value</code></td>
+<td>decimal</td>
+<td style="text-align: right;">Yes</td>
+<td>Calculated index value.</td>
+</tr>
+<tr>
+<td><code>valuation_currency_id</code></td>
+<td>reference</td>
+<td style="text-align: right;">No</td>
+<td>Currency of the reported index value where applicable.</td>
+</tr>
+<tr>
+<td><code>calculation_methodology_reference</code></td>
+<td>string</td>
+<td style="text-align: right;">No</td>
+<td>Calculation procedure or approved methodology reference used for this valuation.</td>
+</tr>
+<tr>
+<td><code>calculation_provenance</code></td>
+<td>string</td>
+<td style="text-align: right;">No</td>
+<td>Traceable source and calculation lineage for this valuation.</td>
+</tr>
+<tr>
+<td><code>recorded_from</code></td>
+<td>datetime</td>
+<td style="text-align: right;">Yes</td>
+<td>Inclusive time this valuation version was recorded.</td>
+</tr>
+<tr>
+<td><code>recorded_to</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Exclusive transaction-time end.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="index-constituent-valuation">Index Constituent Valuation</h3>
+<p><strong>Ontology concept:</strong> <a href="../concepts/index-constituent-valuation/">Index Constituent Valuation</a></p>
+<p><strong>Declared business key:</strong> <code>index_valuation_id + composition_version_id + financial_instrument_id</code>
+One Index Valuation's valuation facts for one constituent business key.</p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Type</th>
+<th style="text-align: right;">Required</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>index_valuation_id</code></td>
+<td>reference</td>
+<td style="text-align: right;">Yes</td>
+<td>Index Valuation containing this record.</td>
+</tr>
+<tr>
+<td><code>composition_version_id</code></td>
+<td>reference</td>
+<td style="text-align: right;">Yes</td>
+<td>Composition version part of the constituent business key.</td>
+</tr>
+<tr>
+<td><code>financial_instrument_id</code></td>
+<td>reference</td>
+<td style="text-align: right;">Yes</td>
+<td>Financial Instrument in the constituent business key.</td>
+</tr>
+<tr>
+<td><code>price_source</code></td>
+<td>string</td>
+<td style="text-align: right;">No</td>
+<td>Source identifier for the observed price; source identity and authority remain to be approved.</td>
+</tr>
+<tr>
+<td><code>price_basis</code></td>
+<td>string</td>
+<td style="text-align: right;">No</td>
+<td>Basis or condition of the observed price; vocabulary remains to be approved.</td>
+</tr>
+<tr>
+<td><code>price_at</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Time represented by the price, distinct from its receipt or valuation time.</td>
+</tr>
+<tr>
+<td><code>market_price</code></td>
+<td>decimal</td>
+<td style="text-align: right;">No</td>
+<td>Observed market price in price_currency_id under price_basis.</td>
+</tr>
+<tr>
+<td><code>price_currency_id</code></td>
+<td>reference</td>
+<td style="text-align: right;">No</td>
+<td>Currency of market price.</td>
+</tr>
+<tr>
+<td><code>valuation_currency_id</code></td>
+<td>reference</td>
+<td style="text-align: right;">No</td>
+<td>Currency used to express constituent value and weight inputs where applicable.</td>
+</tr>
+<tr>
+<td><code>exchange_rate</code></td>
+<td>decimal</td>
+<td style="text-align: right;">No</td>
+<td>Rate converting price currency to valuation currency where applicable.</td>
+</tr>
+<tr>
+<td><code>exchange_rate_source</code></td>
+<td>string</td>
+<td style="text-align: right;">No</td>
+<td>Source or governed rate identifier for the conversion.</td>
+</tr>
+<tr>
+<td><code>exchange_rate_at</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Time represented by the exchange rate.</td>
+</tr>
+<tr>
+<td><code>observed_quantity</code></td>
+<td>decimal</td>
+<td style="text-align: right;">No</td>
+<td>Observed quantity, distinct from the quantity actually used by the calculation.</td>
+</tr>
+<tr>
+<td><code>calculation_quantity_used</code></td>
+<td>decimal</td>
+<td style="text-align: right;">No</td>
+<td>Quantity actually used in this valuation calculation; may differ from prescribed or observed quantity.</td>
+</tr>
+<tr>
+<td><code>calculation_quantity_unit</code></td>
+<td>string</td>
+<td style="text-align: right;">No</td>
+<td>Unit or basis of calculation_quantity_used.</td>
+</tr>
+<tr>
+<td><code>constituent_market_value</code></td>
+<td>decimal</td>
+<td style="text-align: right;">No</td>
+<td>Calculated constituent monetary value in valuation_currency_id.</td>
+</tr>
+<tr>
+<td><code>observed_weight</code></td>
+<td>decimal</td>
+<td style="text-align: right;">No</td>
+<td>Draft observed constituent proportion under an approval-required denominator, valuation point, normalization, precision and rounding rule; distinct from target_weight.</td>
+</tr>
+<tr>
+<td><code>calculation_methodology_reference</code></td>
+<td>string</td>
+<td style="text-align: right;">No</td>
+<td>Calculation procedure or approved methodology reference used for these facts.</td>
+</tr>
+<tr>
+<td><code>calculation_provenance</code></td>
+<td>string</td>
+<td style="text-align: right;">No</td>
+<td>Traceable input, source and calculation lineage.</td>
+</tr>
+<tr>
+<td><code>recorded_from</code></td>
+<td>datetime</td>
+<td style="text-align: right;">Yes</td>
+<td>Inclusive time this valuation record was recorded.</td>
+</tr>
+<tr>
+<td><code>recorded_to</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Exclusive transaction-time end.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="rebalancing">Rebalancing</h3>
+<p><strong>Ontology concept:</strong> <a href="../concepts/rebalancing/">Rebalancing</a></p>
+<p><strong>Retained business identifier:</strong> <code>rebalancing_id</code><strong>Declared business key:</strong> <code>rebalancing_id</code>
+One governed rebalancing event for one Index.</p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Type</th>
+<th style="text-align: right;">Required</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>rebalancing_id</code></td>
+<td>business_identifier</td>
+<td style="text-align: right;">Yes</td>
+<td>Stable identifier for the event.</td>
+</tr>
+<tr>
+<td><code>index_id</code></td>
+<td>reference</td>
+<td style="text-align: right;">Yes</td>
+<td>Index to which the event applies.</td>
+</tr>
+<tr>
+<td><code>resulting_composition_version_id</code></td>
+<td>reference</td>
+<td style="text-align: right;">No</td>
+<td>Prescribed composition version produced where applicable.</td>
+</tr>
+<tr>
+<td><code>announcement_published_at</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Time the announcement was published by its source.</td>
+</tr>
+<tr>
+<td><code>announcement_received_at</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Time the enterprise received the announcement.</td>
+</tr>
+<tr>
+<td><code>approved_at</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Approval time where applicable.</td>
+</tr>
+<tr>
+<td><code>effective_at</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Business-effective event time where applicable.</td>
+</tr>
+<tr>
+<td><code>recorded_from</code></td>
+<td>datetime</td>
+<td style="text-align: right;">Yes</td>
+<td>Inclusive transaction-time start.</td>
+</tr>
+<tr>
+<td><code>recorded_to</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Exclusive transaction-time end.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="reconstitution">Reconstitution</h3>
+<p><strong>Ontology concept:</strong> <a href="../concepts/reconstitution/">Reconstitution</a></p>
+<p><strong>Retained business identifier:</strong> <code>reconstitution_id</code><strong>Declared business key:</strong> <code>reconstitution_id</code>
+One governed reconstitution event for one Index.</p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Type</th>
+<th style="text-align: right;">Required</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>reconstitution_id</code></td>
+<td>business_identifier</td>
+<td style="text-align: right;">Yes</td>
+<td>Stable identifier for the event.</td>
+</tr>
+<tr>
+<td><code>index_id</code></td>
+<td>reference</td>
+<td style="text-align: right;">Yes</td>
+<td>Index to which the event applies.</td>
+</tr>
+<tr>
+<td><code>resulting_composition_version_id</code></td>
+<td>reference</td>
+<td style="text-align: right;">No</td>
+<td>Prescribed composition version produced where applicable.</td>
+</tr>
+<tr>
+<td><code>announcement_published_at</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Time the announcement was published by its source.</td>
+</tr>
+<tr>
+<td><code>announcement_received_at</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Time the enterprise received the announcement.</td>
+</tr>
+<tr>
+<td><code>approved_at</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Approval time where applicable.</td>
+</tr>
+<tr>
+<td><code>effective_at</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Business-effective event time where applicable.</td>
+</tr>
+<tr>
+<td><code>recorded_from</code></td>
+<td>datetime</td>
+<td style="text-align: right;">Yes</td>
+<td>Inclusive transaction-time start.</td>
+</tr>
+<tr>
+<td><code>recorded_to</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Exclusive transaction-time end.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="corporate-action">Corporate Action</h3>
+<p><strong>Ontology concept:</strong> <a href="../concepts/corporate-action/">Corporate Action</a></p>
+<p><strong>Retained business identifier:</strong> <code>corporate_action_id</code><strong>Declared business key:</strong> <code>corporate_action_id</code>
+One sourced Corporate Action event.</p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Type</th>
+<th style="text-align: right;">Required</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>corporate_action_id</code></td>
+<td>business_identifier</td>
+<td style="text-align: right;">Yes</td>
+<td>Stable enterprise identifier for the event.</td>
+</tr>
+<tr>
+<td><code>event_type</code></td>
+<td>string</td>
+<td style="text-align: right;">Yes</td>
+<td>Corporate Action classification; controlled vocabulary remains to be approved.</td>
+</tr>
+<tr>
+<td><code>announcement_published_at</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Time the source published the announcement.</td>
+</tr>
+<tr>
+<td><code>announcement_received_at</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Time the enterprise received the announcement.</td>
+</tr>
+<tr>
+<td><code>effective_at</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Business-effective event time where applicable.</td>
+</tr>
+<tr>
+<td><code>approved_at</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Approval time for the relevant decision where applicable.</td>
+</tr>
+<tr>
+<td><code>recorded_from</code></td>
+<td>datetime</td>
+<td style="text-align: right;">Yes</td>
+<td>Inclusive transaction-time start.</td>
+</tr>
+<tr>
+<td><code>recorded_to</code></td>
+<td>datetime</td>
+<td style="text-align: right;">No</td>
+<td>Exclusive transaction-time end.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="corporate-action-instrument">Corporate Action Instrument</h3>
+<p><strong>Ontology concept:</strong> <a href="../concepts/corporate-action/">Corporate Action</a></p>
+<p><strong>Retained business identifier:</strong> <code>corporate_action_instrument_id</code><strong>Declared business key:</strong> <code>corporate_action_instrument_id</code>
+One Financial Instrument's role in one Corporate Action.</p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Type</th>
+<th style="text-align: right;">Required</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>corporate_action_instrument_id</code></td>
+<td>business_identifier</td>
+<td style="text-align: right;">Yes</td>
+<td>Stable identifier for the event-to-instrument participation.</td>
+</tr>
+<tr>
+<td><code>corporate_action_id</code></td>
+<td>reference</td>
+<td style="text-align: right;">Yes</td>
+<td>Corporate Action event.</td>
+</tr>
+<tr>
+<td><code>financial_instrument_id</code></td>
+<td>reference</td>
+<td style="text-align: right;">Yes</td>
+<td>Affected Financial Instrument.</td>
+</tr>
+<tr>
+<td><code>instrument_effect_role</code></td>
+<td>string</td>
+<td style="text-align: right;">No</td>
+<td>Instrument's role in the event; vocabulary remains to be approved.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="relationships-and-join-keys">Relationships and join keys</h2>
+<table>
+<thead>
+<tr>
+<th>Relationship</th>
+<th>Source</th>
+<th>Target</th>
+<th>Cardinality</th>
+<th>Join key</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>party role held by party</td>
+<td><code>party_role</code></td>
+<td><code>party</code></td>
+<td>many-to-one</td>
+<td><code>party_id</code></td>
+<td>A Party Role is held by one Party.</td>
+</tr>
+<tr>
+<td>index provider assignment</td>
+<td><code>index_provider_assignment</code></td>
+<td><code>index</code></td>
+<td>many-to-one</td>
+<td><code>index_id</code></td>
+<td>An assignment associates one Index with a Party Role of type Index Provider.</td>
+</tr>
+<tr>
+<td>provider role assignment</td>
+<td><code>index_provider_assignment</code></td>
+<td><code>party_role</code></td>
+<td>many-to-one</td>
+<td><code>party_role_id</code></td>
+<td>Provider assignments reference reusable Party Role identities.</td>
+</tr>
+<tr>
+<td>index definition</td>
+<td><code>index_definition_version</code></td>
+<td><code>index</code></td>
+<td>many-to-one</td>
+<td><code>index_id</code></td>
+<td>Definition versions retain the persistent Index identity.</td>
+</tr>
+<tr>
+<td>methodology version</td>
+<td><code>index_methodology_version</code></td>
+<td><code>index_methodology</code></td>
+<td>many-to-one</td>
+<td><code>methodology_id</code></td>
+<td>Business versions retain the persistent methodology identity.</td>
+</tr>
+<tr>
+<td>methodology application index</td>
+<td><code>index_methodology_application</code></td>
+<td><code>index</code></td>
+<td>many-to-one</td>
+<td><code>index_id</code></td>
+<td>Methodology applicability is associated with an Index.</td>
+</tr>
+<tr>
+<td>methodology application version</td>
+<td><code>index_methodology_application</code></td>
+<td><code>index_methodology_version</code></td>
+<td>many-to-one</td>
+<td><code>methodology_version_id</code></td>
+<td>Applicability identifies a business methodology version.</td>
+</tr>
+<tr>
+<td>instrument identifier</td>
+<td><code>financial_instrument_identifier</code></td>
+<td><code>financial_instrument</code></td>
+<td>many-to-one</td>
+<td><code>financial_instrument_id</code></td>
+<td>External identifiers resolve to a persistent instrument identity.</td>
+</tr>
+<tr>
+<td>instrument definition</td>
+<td><code>financial_instrument_definition_version</code></td>
+<td><code>financial_instrument</code></td>
+<td>many-to-one</td>
+<td><code>financial_instrument_id</code></td>
+<td>Definition versions retain persistent instrument identity.</td>
+</tr>
+<tr>
+<td>eligibility index</td>
+<td><code>constituent_eligibility_assessment</code></td>
+<td><code>index</code></td>
+<td>many-to-one</td>
+<td><code>index_id</code></td>
+<td>Each eligibility assessment is for one Index.</td>
+</tr>
+<tr>
+<td>eligibility instrument</td>
+<td><code>constituent_eligibility_assessment</code></td>
+<td><code>financial_instrument</code></td>
+<td>many-to-one</td>
+<td><code>financial_instrument_id</code></td>
+<td>Each eligibility assessment evaluates one Financial Instrument.</td>
+</tr>
+<tr>
+<td>eligibility methodology</td>
+<td><code>constituent_eligibility_assessment</code></td>
+<td><code>index_methodology_version</code></td>
+<td>many-to-one</td>
+<td><code>methodology_version_id</code></td>
+<td>Each assessment identifies the methodology version applied.</td>
+</tr>
+<tr>
+<td>composition index</td>
+<td><code>index_composition_version</code></td>
+<td><code>index</code></td>
+<td>many-to-one</td>
+<td><code>index_id</code></td>
+<td>Composition versions are states of the persistent Index identity; no separate composition lineage identifier is introduced.</td>
+</tr>
+<tr>
+<td>composition constituent</td>
+<td><code>index_constituent</code></td>
+<td><code>index_composition_version</code></td>
+<td>many-to-one</td>
+<td><code>composition_version_id</code></td>
+<td>Each constituent occurrence belongs to one composition version.</td>
+</tr>
+<tr>
+<td>constituent instrument</td>
+<td><code>index_constituent</code></td>
+<td><code>financial_instrument</code></td>
+<td>many-to-one</td>
+<td><code>financial_instrument_id</code></td>
+<td>Each constituent occurrence identifies one Financial Instrument.</td>
+</tr>
+<tr>
+<td>constituent eligibility</td>
+<td><code>index_constituent</code></td>
+<td><code>constituent_eligibility_assessment</code></td>
+<td>many-to-one</td>
+<td><code>eligibility_assessment_id</code></td>
+<td>A constituent may reference the eligibility assessment supporting selection.</td>
+</tr>
+<tr>
+<td>index valuation index</td>
+<td><code>index_valuation</code></td>
+<td><code>index</code></td>
+<td>many-to-one</td>
+<td><code>index_id</code></td>
+<td>Each Index Valuation values one Index.</td>
+</tr>
+<tr>
+<td>index valuation composition</td>
+<td><code>index_valuation</code></td>
+<td><code>index_composition_version</code></td>
+<td>many-to-one</td>
+<td><code>composition_version_id</code></td>
+<td>A valuation references the composition version used where applicable.</td>
+</tr>
+<tr>
+<td>index valuation methodology</td>
+<td><code>index_valuation</code></td>
+<td><code>index_methodology_version</code></td>
+<td>many-to-one</td>
+<td><code>methodology_version_id</code></td>
+<td>A valuation references the methodology version applied where applicable.</td>
+</tr>
+<tr>
+<td>constituent valuation index valuation</td>
+<td><code>index_constituent_valuation</code></td>
+<td><code>index_valuation</code></td>
+<td>many-to-one</td>
+<td><code>index_valuation_id</code></td>
+<td>Each constituent valuation belongs to one Index Valuation point.</td>
+</tr>
+<tr>
+<td>constituent valuation constituent</td>
+<td><code>index_constituent_valuation</code></td>
+<td><code>index_constituent</code></td>
+<td>many-to-one</td>
+<td><code>composition_version_id and financial_instrument_id</code></td>
+<td>Each constituent valuation joins to its constituent using the composition version and instrument business key.</td>
+</tr>
+<tr>
+<td>index valuation currency</td>
+<td><code>index_valuation</code></td>
+<td><code>currency</code></td>
+<td>many-to-one</td>
+<td><code>valuation_currency_id:currency_id</code></td>
+<td>An Index Valuation may reference its output Currency.</td>
+</tr>
+<tr>
+<td>constituent valuation currency</td>
+<td><code>index_constituent_valuation</code></td>
+<td><code>currency</code></td>
+<td>many-to-one</td>
+<td><code>price_currency_id:currency_id</code></td>
+<td>A constituent valuation may reference the Currency of its price.</td>
+</tr>
+<tr>
+<td>constituent valuation output currency</td>
+<td><code>index_constituent_valuation</code></td>
+<td><code>currency</code></td>
+<td>many-to-one</td>
+<td><code>valuation_currency_id:currency_id</code></td>
+<td>A constituent valuation may reference the Currency used for its monetary value.</td>
+</tr>
+<tr>
+<td>instrument denomination currency</td>
+<td><code>financial_instrument_definition_version</code></td>
+<td><code>currency</code></td>
+<td>many-to-one</td>
+<td><code>currency_id</code></td>
+<td>An instrument definition may reference a denomination Currency.</td>
+</tr>
+<tr>
+<td>instrument venue instrument</td>
+<td><code>instrument_trading_venue</code></td>
+<td><code>financial_instrument</code></td>
+<td>many-to-one</td>
+<td><code>financial_instrument_id</code></td>
+<td>A time-bounded instrument-to-venue relationship references one Financial Instrument.</td>
+</tr>
+<tr>
+<td>instrument venue venue</td>
+<td><code>instrument_trading_venue</code></td>
+<td><code>trading_venue</code></td>
+<td>many-to-one</td>
+<td><code>trading_venue_id</code></td>
+<td>A time-bounded instrument-to-venue relationship references one Trading Venue.</td>
+</tr>
+<tr>
+<td>venue market</td>
+<td><code>trading_venue</code></td>
+<td><code>market</code></td>
+<td>many-to-one</td>
+<td><code>market_id</code></td>
+<td>A Trading Venue may operate in a Market context.</td>
+</tr>
+<tr>
+<td>rebalancing index</td>
+<td><code>rebalancing</code></td>
+<td><code>index</code></td>
+<td>many-to-one</td>
+<td><code>index_id</code></td>
+<td>Each Rebalancing applies to one Index.</td>
+</tr>
+<tr>
+<td>rebalancing result</td>
+<td><code>rebalancing</code></td>
+<td><code>index_composition_version</code></td>
+<td>many-to-one</td>
+<td><code>resulting_composition_version_id:composition_version_id</code></td>
+<td>A Rebalancing may produce a prescribed composition version.</td>
+</tr>
+<tr>
+<td>reconstitution index</td>
+<td><code>reconstitution</code></td>
+<td><code>index</code></td>
+<td>many-to-one</td>
+<td><code>index_id</code></td>
+<td>Each Reconstitution applies to one Index.</td>
+</tr>
+<tr>
+<td>reconstitution result</td>
+<td><code>reconstitution</code></td>
+<td><code>index_composition_version</code></td>
+<td>many-to-one</td>
+<td><code>resulting_composition_version_id:composition_version_id</code></td>
+<td>A Reconstitution may produce a prescribed composition version.</td>
+</tr>
+<tr>
+<td>corporate action instrument</td>
+<td><code>corporate_action_instrument</code></td>
+<td><code>corporate_action</code></td>
+<td>many-to-one</td>
+<td><code>corporate_action_id</code></td>
+<td>An action can affect one or more instruments.</td>
+</tr>
+<tr>
+<td>corporate action affected instrument</td>
+<td><code>corporate_action_instrument</code></td>
+<td><code>financial_instrument</code></td>
+<td>many-to-one</td>
+<td><code>financial_instrument_id</code></td>
+<td>Each event participation identifies one affected Financial Instrument.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="prescribed-and-observed-facts">Prescribed and observed facts</h2>
+<ul>
+<li>Composition basis: <code>composition_basis</code> is <code>prescribed</code> or <code>observed</code>.</li>
+<li>Prescribed measures on <code>index_constituent</code>: target_weight, prescribed_calculation_quantity.</li>
+<li>Observed measures on <code>index_constituent_valuation</code>: market_price, observed_quantity, calculation_quantity_used, constituent_market_value, observed_weight.</li>
+<li>Composition changes are triggered by constituent_membership, prescribed_target_weight, prescribed_calculation_quantity; market_price, observed_weight alone do not create a new composition.</li>
+<li><code>target_weight</code> is a draft prescribed proportion; <code>observed_weight</code> is a draft measured proportion. Denominator, normalization, precision and rounding semantics require accountable business approval.</li>
+<li><code>observed_quantity</code> is distinct from <code>calculation_quantity_used</code>; price, exchange-rate, calculation-methodology and provenance facts are retained separately.</li>
+</ul>
+<h2 id="assumptions">Assumptions</h2>
+<ul>
+<li>Index, Index Methodology and Financial Instrument have persistent business identities independent of versioned definitions.</li>
+<li>Index Provider is a Party Role Type played by a Party.</li>
+<li>Index identity is sufficient to identify its composition domain; a second persistent composition-lineage identifier is not required in the initial model.</li>
+<li>composition_version_id is a stable business-effective version identity, not a transaction-record surrogate.</li>
+<li>An Index Constituent is naturally identified by composition_version_id and financial_instrument_id, assuming an instrument occurs at most once in a composition version.</li>
+<li>An Index Constituent Valuation is naturally identified by index_valuation_id and the constituent business key.</li>
+<li>Standalone identifiers remain for independently referenced business versions, repeatable assessments, assignments, events and valuation points; these are business identities, not physical row surrogates.</li>
+<li>Prescribed target weights and calculation quantities are distinct from observed valuation measures.</li>
+<li>Changes to membership, prescribed target weights or prescribed calculation quantities may create a new composition version.</li>
+<li>Market-price and observed-weight changes alone create valuation facts, not a new composition version.</li>
+<li>Constituent membership and prescribed measures inherit the valid-time interval of their composition version.</li>
+<li>Corrections to a composition version replace its complete constituent snapshot atomically in transaction time.</li>
+<li>Transaction-record surrogate identifiers and current-record indicators belong to physical implementation, not business identity.</li>
+<li>Market and Trading Venue represent distinct reusable business concepts.</li>
+</ul>
+<h2 id="open-questions">Open questions</h2>
+<ul>
+<li>Which natural business identifiers and external identifier schemes are authoritative for Index, methodology and Financial Instrument?</li>
+<li>Are business version labels unique within their persistent Index, methodology and other parent identities, and can they serve as natural candidate keys?</li>
+<li>Which retained assignment, assessment, event and valuation identifiers are externally meaningful business identifiers versus implementation-assigned enterprise identifiers?</li>
+<li>Can two distinct Index Valuations share an Index, valuation time, value measure, methodology and calculation basis, and what natural valuation key should consumers use?</li>
+<li>Can an Index Methodology be shared by multiple Indices, and what approvals govern methodology versions?</li>
+<li>Can one instrument occur more than once in a composition version (for example by share class, venue, currency or calculation sleeve), or is (composition_version_id, financial_instrument_id) unique?</li>
+<li>Can an Index have concurrent composition tracks beyond prescribed and observed states, and would that require a composition scope key?</li>
+<li>What are the denominator, unit, precision and calculation basis for target and observed weights?</li>
+<li>Which prescribed and observed quantities are required, and which quantity changes warrant a new composition version?</li>
+<li>Are valid periods business dates or timestamps, which time zone/calendar and high-value timestamp precision apply, and how are corrections and overlaps governed?</li>
+<li>Must corrections to a composition version always replace the complete constituent snapshot, or may transaction-time correction be scoped to changed occurrences while preserving atomic as-was reconstruction?</li>
+<li>How do rebalancing and reconstitution differ operationally, and can one event perform both?</li>
+<li>Which index valuation measures, price-source and price-basis vocabularies, currency conversions, exchange-rate sources and valuation calendars are required?</li>
+<li>What are the approved denominator, precision, normalization, rounding and timing rules for target and observed weights?</li>
+<li>Which Currency, Market and Trading Venue code systems and lifecycle sources are authoritative?</li>
+<li>Which provider roles, composition states, eligibility outcomes and approval authorities are in scope?</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.sections", "navigation.top", "search.highlight", "search.suggest"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../assets/javascripts/diagram-controls.js"></script>
+      
+    
+  </body>
+</html>

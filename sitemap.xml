@@ -1,115 +1,215 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
-         <loc>https://unpaidbear.github.io/enterprise-data-portal/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/</loc>
+         <lastmod>2026-12-02</lastmod>
     </url>
     <url>
-         <loc>https://unpaidbear.github.io/enterprise-data-portal/assurance-validation/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/assurance-validation/</loc>
+         <lastmod>2026-12-02</lastmod>
     </url>
     <url>
-         <loc>https://unpaidbear.github.io/enterprise-data-portal/generated/decisions/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/data-products/</loc>
+         <lastmod>2026-12-02</lastmod>
     </url>
     <url>
-         <loc>https://unpaidbear.github.io/enterprise-data-portal/generated/glossary/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/decisions/</loc>
+         <lastmod>2026-12-02</lastmod>
     </url>
     <url>
-         <loc>https://unpaidbear.github.io/enterprise-data-portal/generated/ontology/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/diagrams/</loc>
+         <lastmod>2026-12-02</lastmod>
     </url>
     <url>
-         <loc>https://unpaidbear.github.io/enterprise-data-portal/generated/ownership/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/glossary/</loc>
+         <lastmod>2026-12-02</lastmod>
     </url>
     <url>
-         <loc>https://unpaidbear.github.io/enterprise-data-portal/generated/release/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/logical-erd/</loc>
+         <lastmod>2026-12-02</lastmod>
     </url>
     <url>
-         <loc>https://unpaidbear.github.io/enterprise-data-portal/generated/standards/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/logical-model/</loc>
+         <lastmod>2026-12-02</lastmod>
     </url>
     <url>
-         <loc>https://unpaidbear.github.io/enterprise-data-portal/generated/concepts/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/ontology/</loc>
+         <lastmod>2026-12-02</lastmod>
     </url>
     <url>
-         <loc>https://unpaidbear.github.io/enterprise-data-portal/generated/concepts/ingredient/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/ownership/</loc>
+         <lastmod>2026-12-02</lastmod>
     </url>
     <url>
-         <loc>https://unpaidbear.github.io/enterprise-data-portal/generated/concepts/organisation/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/release/</loc>
+         <lastmod>2026-12-02</lastmod>
     </url>
     <url>
-         <loc>https://unpaidbear.github.io/enterprise-data-portal/generated/concepts/party-role-type/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/standards/</loc>
+         <lastmod>2026-12-02</lastmod>
     </url>
     <url>
-         <loc>https://unpaidbear.github.io/enterprise-data-portal/generated/concepts/party-role/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/concepts/</loc>
+         <lastmod>2026-12-02</lastmod>
     </url>
     <url>
-         <loc>https://unpaidbear.github.io/enterprise-data-portal/generated/concepts/party/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/concepts/constituent-eligibility/</loc>
+         <lastmod>2026-12-02</lastmod>
     </url>
     <url>
-         <loc>https://unpaidbear.github.io/enterprise-data-portal/generated/concepts/person/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/concepts/corporate-action/</loc>
+         <lastmod>2026-12-02</lastmod>
     </url>
     <url>
-         <loc>https://unpaidbear.github.io/enterprise-data-portal/generated/concepts/product/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/concepts/currency/</loc>
+         <lastmod>2026-12-02</lastmod>
     </url>
     <url>
-         <loc>https://unpaidbear.github.io/enterprise-data-portal/generated/concepts/recipe-component/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/concepts/financial-instrument/</loc>
+         <lastmod>2026-12-02</lastmod>
     </url>
     <url>
-         <loc>https://unpaidbear.github.io/enterprise-data-portal/generated/concepts/recipe/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/concepts/index-composition/</loc>
+         <lastmod>2026-12-02</lastmod>
     </url>
     <url>
-         <loc>https://unpaidbear.github.io/enterprise-data-portal/generated/decisions/ADR-0001-model-as-code/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/concepts/index-constituent-valuation/</loc>
+         <lastmod>2026-12-02</lastmod>
     </url>
     <url>
-         <loc>https://unpaidbear.github.io/enterprise-data-portal/generated/decisions/ADR-0002-stable-urn-identifiers/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/concepts/index-constituent/</loc>
+         <lastmod>2026-12-02</lastmod>
     </url>
     <url>
-         <loc>https://unpaidbear.github.io/enterprise-data-portal/generated/decisions/ADR-0003-independent-artefact-and-ontology-release-versioning/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/concepts/index-methodology/</loc>
+         <lastmod>2026-12-02</lastmod>
     </url>
     <url>
-         <loc>https://unpaidbear.github.io/enterprise-data-portal/generated/decisions/ADR-0004-party-and-party-role-modelling-pattern/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/concepts/index-valuation/</loc>
+         <lastmod>2026-12-02</lastmod>
     </url>
     <url>
-         <loc>https://unpaidbear.github.io/enterprise-data-portal/generated/decisions/ADR-0005-recipe-component-modelling-pattern/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/concepts/market/</loc>
+         <lastmod>2026-12-02</lastmod>
     </url>
     <url>
-         <loc>https://unpaidbear.github.io/enterprise-data-portal/generated/decisions/ADR-0006-federated-business-ownership/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/concepts/organisation/</loc>
+         <lastmod>2026-12-02</lastmod>
     </url>
     <url>
-         <loc>https://unpaidbear.github.io/enterprise-data-portal/generated/decisions/ADR-0007-git-based-governance-and-approval/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/concepts/overview/</loc>
+         <lastmod>2026-12-02</lastmod>
     </url>
     <url>
-         <loc>https://unpaidbear.github.io/enterprise-data-portal/generated/standards/identifier-conventions/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/concepts/party-role-type/</loc>
+         <lastmod>2026-12-02</lastmod>
     </url>
     <url>
-         <loc>https://unpaidbear.github.io/enterprise-data-portal/generated/standards/ontology-modelling/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/concepts/party-role/</loc>
+         <lastmod>2026-12-02</lastmod>
     </url>
     <url>
-         <loc>https://unpaidbear.github.io/enterprise-data-portal/generated/standards/versioning-policy/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/concepts/party/</loc>
+         <lastmod>2026-12-02</lastmod>
+    </url>
+    <url>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/concepts/person/</loc>
+         <lastmod>2026-12-02</lastmod>
+    </url>
+    <url>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/concepts/rebalancing/</loc>
+         <lastmod>2026-12-02</lastmod>
+    </url>
+    <url>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/concepts/reconstitution/</loc>
+         <lastmod>2026-12-02</lastmod>
+    </url>
+    <url>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/concepts/trading-venue/</loc>
+         <lastmod>2026-12-02</lastmod>
+    </url>
+    <url>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/data-products/future-index-composition/</loc>
+         <lastmod>2026-12-02</lastmod>
+    </url>
+    <url>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/data-products/index-composition-eod/</loc>
+         <lastmod>2026-12-02</lastmod>
+    </url>
+    <url>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/data-products/index-constituent-eod/</loc>
+         <lastmod>2026-12-02</lastmod>
+    </url>
+    <url>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/data-products/index-constituent-valuation/</loc>
+         <lastmod>2026-12-02</lastmod>
+    </url>
+    <url>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/data-products/index-reference/</loc>
+         <lastmod>2026-12-02</lastmod>
+    </url>
+    <url>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/data-products/index-temporal-history/</loc>
+         <lastmod>2026-12-02</lastmod>
+    </url>
+    <url>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/data-products/index-valuation/</loc>
+         <lastmod>2026-12-02</lastmod>
+    </url>
+    <url>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/decisions/ADR-0001-model-as-code/</loc>
+         <lastmod>2026-12-02</lastmod>
+    </url>
+    <url>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/decisions/ADR-0002-stable-urn-identifiers/</loc>
+         <lastmod>2026-12-02</lastmod>
+    </url>
+    <url>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/decisions/ADR-0003-independent-artefact-and-ontology-release-versioning/</loc>
+         <lastmod>2026-12-02</lastmod>
+    </url>
+    <url>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/decisions/ADR-0004-party-and-party-role-modelling-pattern/</loc>
+         <lastmod>2026-12-02</lastmod>
+    </url>
+    <url>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/decisions/ADR-0005-recipe-component-modelling-pattern/</loc>
+         <lastmod>2026-12-02</lastmod>
+    </url>
+    <url>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/decisions/ADR-0006-federated-business-ownership/</loc>
+         <lastmod>2026-12-02</lastmod>
+    </url>
+    <url>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/decisions/ADR-0007-git-based-governance-and-approval/</loc>
+         <lastmod>2026-12-02</lastmod>
+    </url>
+    <url>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/decisions/ADR-0008-valid-and-transaction-temporal-modelling/</loc>
+         <lastmod>2026-12-02</lastmod>
+    </url>
+    <url>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/decisions/ADR-0009-prescribed-and-observed-business-states/</loc>
+         <lastmod>2026-12-02</lastmod>
+    </url>
+    <url>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/decisions/ADR-0010-composition-and-component-modelling-pattern/</loc>
+         <lastmod>2026-12-02</lastmod>
+    </url>
+    <url>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/decisions/ADR-0011-consumer-oriented-data-products/</loc>
+         <lastmod>2026-12-02</lastmod>
+    </url>
+    <url>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/standards/identifier-conventions/</loc>
+         <lastmod>2026-12-02</lastmod>
+    </url>
+    <url>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/standards/ontology-modelling/</loc>
+         <lastmod>2026-12-02</lastmod>
+    </url>
+    <url>
+         <loc>https://unpaidbear.github.io/enterprise-data-portal-index/generated/standards/versioning-policy/</loc>
+         <lastmod>2026-12-02</lastmod>
     </url>
 </urlset>

@@ -57,3 +57,134 @@
   background: #4b2424;
   border-color: #bd6767;
 }
+
+.diagram-panel {
+  --diagram-label-color: #172554;
+  --diagram-link-color: #172554;
+  --diagram-edge-background: #f8fafc;
+  --diagram-neutral-fill: #f8fafc;
+  --diagram-neutral-stroke: #475569;
+  margin: 1rem 0 2rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.35rem;
+  overflow: hidden;
+}
+
+.diagram-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.45rem;
+  border-bottom: 1px solid var(--md-default-fg-color--lightest);
+  background: var(--md-code-bg-color);
+}
+
+.diagram-control {
+  min-height: 2rem;
+  padding: 0.2rem 0.6rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.25rem;
+  color: var(--md-default-fg-color);
+  background: var(--md-default-bg-color);
+  font: inherit;
+  cursor: pointer;
+}
+
+.diagram-control:hover,
+.diagram-control:focus-visible {
+  border-color: var(--md-accent-fg-color);
+  outline: 2px solid var(--md-accent-fg-color);
+  outline-offset: 1px;
+}
+
+.diagram-control:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.diagram-viewport {
+  min-height: 18rem;
+  max-height: 70vh;
+  position: relative;
+  overflow: hidden;
+  touch-action: none;
+  cursor: grab;
+}
+
+.diagram-viewport.is-panning {
+  cursor: grabbing;
+}
+
+.diagram-viewport svg {
+  display: block;
+  max-width: none !important;
+  transform-origin: 0 0;
+  user-select: none;
+}
+
+.diagram-viewport .entityBox {
+  fill: var(--diagram-neutral-fill) !important;
+  stroke: var(--diagram-neutral-stroke) !important;
+}
+
+.diagram-viewport .node .label,
+.diagram-viewport .nodeLabel,
+.diagram-viewport .node foreignObject div,
+.diagram-viewport .nodeLabel p,
+.diagram-viewport .node text,
+.diagram-viewport .nodeLabel text,
+.diagram-viewport .node tspan,
+.diagram-viewport .edgeLabel,
+.diagram-viewport .edgeLabel span,
+.diagram-viewport .edgeLabel text,
+.diagram-viewport .edgeLabel tspan {
+  color: var(--diagram-label-color) !important;
+  fill: var(--diagram-label-color) !important;
+}
+
+.diagram-viewport .node foreignObject div,
+.diagram-viewport .node .nodeLabel,
+.diagram-viewport .node .nodeLabel p {
+  background-color: transparent !important;
+}
+
+.diagram-viewport .nodeLabel p {
+  margin: 0;
+}
+
+.diagram-viewport a,
+.diagram-viewport a .nodeLabel,
+.diagram-viewport a .nodeLabel p,
+.diagram-viewport a text {
+  color: var(--diagram-link-color) !important;
+  fill: var(--diagram-link-color) !important;
+  text-decoration: underline;
+  text-decoration-color: currentColor;
+  text-underline-offset: 0.12em;
+  font-weight: 600;
+}
+
+.diagram-viewport a:hover,
+.diagram-viewport a:focus-visible {
+  filter: brightness(1.15);
+}
+
+.diagram-viewport .edgeLabel rect,
+.diagram-viewport .labelBkg {
+  fill: var(--diagram-edge-background) !important;
+}
+
+.diagram-panel:fullscreen {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  background: var(--md-default-bg-color);
+}
+
+.diagram-panel:fullscreen .diagram-viewport {
+  flex: 1;
+  max-height: none;
+}

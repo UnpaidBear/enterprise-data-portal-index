@@ -1,0 +1,3238 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Draft, model-driven business architecture for financial index and benchmark management.">
+      
+      
+      
+        <link rel="canonical" href="https://unpaidbear.github.io/enterprise-data-portal-index/generated/diagrams/">
+      
+      
+        <link rel="prev" href="../ontology/">
+      
+      
+        <link rel="next" href="../logical-model/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Subject-area diagrams - Financial Index Management Architecture Portal</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/portal.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#subject-area-architecture-diagrams" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Financial Index Management Architecture Portal" class="md-header__button md-logo" aria-label="Financial Index Management Architecture Portal" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Financial Index Management Architecture Portal
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Subject-area diagrams
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Financial Index Management Architecture Portal" class="md-nav__button md-logo" aria-label="Financial Index Management Architecture Portal" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Financial Index Management Architecture Portal
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Discover
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Discover
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../glossary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Business glossary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_2" id="__nav_2_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Concepts
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Concepts
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts/overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts/party/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Party
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts/person/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Person
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts/organisation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Organisation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts/party-role/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Party Role
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts/party-role-type/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Party Role Type
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts/financial-instrument/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Financial Instrument
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts/currency/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Currency
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts/market/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Market
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts/trading-venue/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Trading Venue
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Index
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts/index-methodology/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Index Methodology
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts/index-composition/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Index Composition
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts/index-constituent/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Index Constituent
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts/constituent-eligibility/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Constituent Eligibility
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts/index-valuation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Index Valuation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts/index-constituent-valuation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Index Constituent Valuation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts/rebalancing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rebalancing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts/reconstitution/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reconstitution
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts/corporate-action/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Corporate Action
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ontology/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Business ontology
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Subject-area diagrams
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Subject-area diagrams
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#party-and-ownership" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Party and Ownership
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Party and Ownership">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#business-concepts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Business concepts
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#logical-entities-and-keys" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Logical entities and keys
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#index-definition-and-methodology" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Index Definition and Methodology
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Index Definition and Methodology">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#business-concepts_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Business concepts
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#logical-entities-and-keys_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Logical entities and keys
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#composition-and-constituents" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Composition and Constituents
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Composition and Constituents">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#business-concepts_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Business concepts
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#logical-entities-and-keys_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Logical entities and keys
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#valuation-and-measures" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Valuation and Measures
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Valuation and Measures">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#business-concepts_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Business concepts
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#logical-entities-and-keys_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Logical entities and keys
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#financial-reference-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Financial Reference Data
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Financial Reference Data">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#business-concepts_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Business concepts
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#logical-entities-and-keys_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Logical entities and keys
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#index-events" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Index Events
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Index Events">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#business-concepts_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Business concepts
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#logical-entities-and-keys_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Logical entities and keys
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../logical-model/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Logical information model
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../logical-erd/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Logical entity relationships
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_7" id="__nav_2_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data products
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Data products
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../data-products/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Catalogue
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../data-products/future-index-composition/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Future Index Composition
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../data-products/index-composition-eod/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Index Composition EOD
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../data-products/index-constituent-eod/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Index Constituent EOD
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../data-products/index-constituent-valuation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Index Constituent Valuation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../data-products/index-reference/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Index Reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../data-products/index-temporal-history/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Index Temporal History
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../data-products/index-valuation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Index Valuation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Governance
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Governance
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ownership/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ownership and stewardship
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Architecture decisions
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Architecture decisions
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../decisions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Register
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../decisions/ADR-0001-model-as-code/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-0001: Model as Code
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../decisions/ADR-0002-stable-urn-identifiers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-0002: Stable URN Identifiers
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../decisions/ADR-0003-independent-artefact-and-ontology-release-versioning/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-0003: Independent Artefact and Ontology Release Versioning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../decisions/ADR-0004-party-and-party-role-modelling-pattern/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-0004: Party and Party Role Modelling Pattern
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../decisions/ADR-0005-recipe-component-modelling-pattern/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-0005: Recipe Component Modelling Pattern
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../decisions/ADR-0006-federated-business-ownership/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-0006: Federated Business Ownership
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../decisions/ADR-0007-git-based-governance-and-approval/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-0007: Git-Based Governance and Approval
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../decisions/ADR-0008-valid-and-transaction-temporal-modelling/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-0008: Valid and Transaction Temporal Modelling
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../decisions/ADR-0009-prescribed-and-observed-business-states/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-0009: Prescribed and Observed Business States
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../decisions/ADR-0010-composition-and-component-modelling-pattern/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-0010: Composition and Component Modelling Pattern
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../decisions/ADR-0011-consumer-oriented-data-products/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-0011: Consumer-Oriented Data Products — Serve the Many and the Few
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Architecture standards
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Architecture standards
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../standards/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../standards/identifier-conventions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Identifier Conventions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../standards/ontology-modelling/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ontology Modelling Standard
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../standards/versioning-policy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ontology Versioning Policy
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reference
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Reference
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../release/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ontology release
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../assurance-validation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Assurance and validation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#party-and-ownership" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Party and Ownership
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Party and Ownership">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#business-concepts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Business concepts
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#logical-entities-and-keys" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Logical entities and keys
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#index-definition-and-methodology" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Index Definition and Methodology
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Index Definition and Methodology">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#business-concepts_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Business concepts
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#logical-entities-and-keys_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Logical entities and keys
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#composition-and-constituents" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Composition and Constituents
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Composition and Constituents">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#business-concepts_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Business concepts
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#logical-entities-and-keys_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Logical entities and keys
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#valuation-and-measures" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Valuation and Measures
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Valuation and Measures">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#business-concepts_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Business concepts
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#logical-entities-and-keys_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Logical entities and keys
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#financial-reference-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Financial Reference Data
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Financial Reference Data">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#business-concepts_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Business concepts
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#logical-entities-and-keys_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Logical entities and keys
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#index-events" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Index Events
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Index Events">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#business-concepts_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Business concepts
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#logical-entities-and-keys_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Logical entities and keys
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<!-- Generated by generators/generate_docs.py; do not edit. -->
+
+<h1 id="subject-area-architecture-diagrams">Subject-area architecture diagrams</h1>
+<p>The full business ontology remains available on the
+<a href="../ontology/">Business ontology</a> page. These views are generated from the
+ontology, logical information model and <code>models/diagram-views.yaml</code>. Click a
+concept to open its governed definition. Relationship labels are simplified
+for readability; complete meanings and lifecycle metadata remain in the
+ontology pages.</p>
+<p>Use the controls over each diagram to zoom, pan, reset the view or open it
+full-screen.</p>
+<h2 id="party-and-ownership">Party and Ownership</h2>
+<h3 id="business-concepts">Business concepts</h3>
+<div class="diagram-panel" data-diagram-panel="party-and-ownership-concepts" role="group" aria-label="Party and Ownership business concepts">
+  <div class="diagram-toolbar" role="toolbar" aria-label="Party and Ownership business concepts controls">
+    <button class="diagram-control" type="button" data-diagram-action="zoom-in" aria-label="Zoom in" title="Zoom in">+</button>
+    <button class="diagram-control" type="button" data-diagram-action="zoom-out" aria-label="Zoom out" title="Zoom out">−</button>
+    <button class="diagram-control" type="button" data-diagram-action="reset" aria-label="Reset diagram view" title="Reset diagram view">Reset</button>
+    <button class="diagram-control" type="button" data-diagram-action="fullscreen" aria-label="Open diagram full screen" title="Open diagram full screen">Full screen</button>
+  </div>
+  <div class="diagram-viewport">
+    <pre class="mermaid" data-diagram-source>flowchart LR
+  n_party[&#34;Party&#34;]
+  n_person[&#34;Person&#34;]
+  n_organisation[&#34;Organisation&#34;]
+  n_party_role[&#34;Party Role&#34;]
+  n_party_role_type[&#34;Party Role Type&#34;]
+  n_index[&#34;Index&#34;]
+  n_person --&gt;|&#34;specialises&#34;| n_party
+  n_organisation --&gt;|&#34;specialises&#34;| n_party
+  n_party_role --&gt;|&#34;is held by&#34;| n_party
+  n_party_role --&gt;|&#34;has role type&#34;| n_party_role_type
+  n_index --&gt;|&#34;is provided by&#34;| n_party_role
+  classDef party_and_ownership fill:#DCEBFA,stroke:#DCEBFA,color:#172033
+  classDef context fill:#F1F5F9,stroke:#64748B,color:#334155
+  class n_party party_and_ownership
+  class n_person party_and_ownership
+  class n_organisation party_and_ownership
+  class n_party_role party_and_ownership
+  class n_party_role_type party_and_ownership
+  class n_index context
+  click n_party href &#34;../concepts/party/&#34; &#34;Open Party&#34;
+  click n_person href &#34;../concepts/person/&#34; &#34;Open Person&#34;
+  click n_organisation href &#34;../concepts/organisation/&#34; &#34;Open Organisation&#34;
+  click n_party_role href &#34;../concepts/party-role/&#34; &#34;Open Party Role&#34;
+  click n_party_role_type href &#34;../concepts/party-role-type/&#34; &#34;Open Party Role Type&#34;
+  click n_index href &#34;../concepts/index/&#34; &#34;Open Index&#34;</pre>
+  </div>
+</div>
+
+<h3 id="logical-entities-and-keys">Logical entities and keys</h3>
+<div class="diagram-panel" data-diagram-panel="party-and-ownership-logical-entities" role="group" aria-label="Party and Ownership logical entities and keys">
+  <div class="diagram-toolbar" role="toolbar" aria-label="Party and Ownership logical entities and keys controls">
+    <button class="diagram-control" type="button" data-diagram-action="zoom-in" aria-label="Zoom in" title="Zoom in">+</button>
+    <button class="diagram-control" type="button" data-diagram-action="zoom-out" aria-label="Zoom out" title="Zoom out">−</button>
+    <button class="diagram-control" type="button" data-diagram-action="reset" aria-label="Reset diagram view" title="Reset diagram view">Reset</button>
+    <button class="diagram-control" type="button" data-diagram-action="fullscreen" aria-label="Open diagram full screen" title="Open diagram full screen">Full screen</button>
+  </div>
+  <div class="diagram-viewport">
+    <pre class="mermaid" data-diagram-source>erDiagram
+  party_role }o--|| party : &#34;party_id&#34;
+  party {
+    string party_id PK &#34;Stable enterprise Party identifier.&#34;
+  }
+  party_role {
+    string party_role_id PK &#34;Stable identifier for the Party Role instance.&#34;
+    string party_id FK &#34;Party holding this role.&#34;
+    string party_role_type &#34;Governed role type; Index Provider is an initial value.&#34;
+    datetime valid_from &#34;Inclusive business-effective start.&#34;
+    datetime valid_to &#34;Exclusive business-effective end.&#34;
+    datetime recorded_from &#34;Inclusive transaction-time start.&#34;
+    datetime recorded_to &#34;Exclusive transaction-time end.&#34;
+  }</pre>
+  </div>
+</div>
+<h2 id="index-definition-and-methodology">Index Definition and Methodology</h2>
+<h3 id="business-concepts_1">Business concepts</h3>
+<div class="diagram-panel" data-diagram-panel="index-definition-and-methodology-concepts" role="group" aria-label="Index Definition and Methodology business concepts">
+  <div class="diagram-toolbar" role="toolbar" aria-label="Index Definition and Methodology business concepts controls">
+    <button class="diagram-control" type="button" data-diagram-action="zoom-in" aria-label="Zoom in" title="Zoom in">+</button>
+    <button class="diagram-control" type="button" data-diagram-action="zoom-out" aria-label="Zoom out" title="Zoom out">−</button>
+    <button class="diagram-control" type="button" data-diagram-action="reset" aria-label="Reset diagram view" title="Reset diagram view">Reset</button>
+    <button class="diagram-control" type="button" data-diagram-action="fullscreen" aria-label="Open diagram full screen" title="Open diagram full screen">Full screen</button>
+  </div>
+  <div class="diagram-viewport">
+    <pre class="mermaid" data-diagram-source>flowchart LR
+  n_index[&#34;Index&#34;]
+  n_index_methodology[&#34;Index Methodology&#34;]
+  n_index --&gt;|&#34;uses methodology&#34;| n_index_methodology
+  classDef index_definition_and_methodology fill:#E8E0F7,stroke:#E8E0F7,color:#172033
+  classDef context fill:#F1F5F9,stroke:#64748B,color:#334155
+  class n_index index_definition_and_methodology
+  class n_index_methodology index_definition_and_methodology
+  click n_index href &#34;../concepts/index/&#34; &#34;Open Index&#34;
+  click n_index_methodology href &#34;../concepts/index-methodology/&#34; &#34;Open Index Methodology&#34;</pre>
+  </div>
+</div>
+
+<h3 id="logical-entities-and-keys_1">Logical entities and keys</h3>
+<div class="diagram-panel" data-diagram-panel="index-definition-and-methodology-logical-entities" role="group" aria-label="Index Definition and Methodology logical entities and keys">
+  <div class="diagram-toolbar" role="toolbar" aria-label="Index Definition and Methodology logical entities and keys controls">
+    <button class="diagram-control" type="button" data-diagram-action="zoom-in" aria-label="Zoom in" title="Zoom in">+</button>
+    <button class="diagram-control" type="button" data-diagram-action="zoom-out" aria-label="Zoom out" title="Zoom out">−</button>
+    <button class="diagram-control" type="button" data-diagram-action="reset" aria-label="Reset diagram view" title="Reset diagram view">Reset</button>
+    <button class="diagram-control" type="button" data-diagram-action="fullscreen" aria-label="Open diagram full screen" title="Open diagram full screen">Full screen</button>
+  </div>
+  <div class="diagram-viewport">
+    <pre class="mermaid" data-diagram-source>erDiagram
+  index_provider_assignment }o--|| index : &#34;index_id&#34;
+  index_definition_version }o--|| index : &#34;index_id&#34;
+  index_methodology_version }o--|| index_methodology : &#34;methodology_id&#34;
+  index_methodology_application }o--|| index : &#34;index_id&#34;
+  index_methodology_application }o--|| index_methodology_version : &#34;methodology_version_id&#34;
+  index {
+    string index_id PK &#34;Stable enterprise Index identifier.&#34;
+  }
+  index_definition_version {
+    string index_definition_version_id PK &#34;Stable identifier for this Index definition version.&#34;
+    string index_id UK &#34;Persistent Index identity.&#34;
+    string index_name UK &#34;Business name in this definition version.&#34;
+    datetime valid_from UK &#34;Inclusive business-effective start.&#34;
+    datetime valid_to &#34;Exclusive business-effective end.&#34;
+    datetime recorded_from &#34;Inclusive transaction-time start.&#34;
+    datetime recorded_to &#34;Exclusive transaction-time end.&#34;
+    datetime announcement_published_at &#34;Time the announcement was published by its source.&#34;
+    datetime announcement_received_at &#34;Time the enterprise received the announcement.&#34;
+    datetime approved_at &#34;Approval time where applicable.&#34;
+  }
+  index_provider_assignment {
+    string provider_assignment_id PK &#34;Stable identifier for this provider assignment.&#34;
+    string index_id UK &#34;Index receiving the provider role.&#34;
+    string party_role_id UK &#34;Party Role instance of type Index Provider.&#34;
+    datetime valid_from UK &#34;Inclusive business-effective start.&#34;
+    datetime valid_to &#34;Exclusive business-effective end.&#34;
+    datetime recorded_from &#34;Inclusive transaction-time start.&#34;
+    datetime recorded_to &#34;Exclusive transaction-time end.&#34;
+  }
+  index_methodology {
+    string methodology_id PK &#34;Stable enterprise Index Methodology identifier.&#34;
+  }
+  index_methodology_version {
+    string methodology_version_id PK &#34;Stable identifier for this business methodology version.&#34;
+    string methodology_id UK &#34;Persistent Index Methodology identity.&#34;
+    string business_version_label UK &#34;Business methodology version label, distinct from ontology artefact versions.&#34;
+    datetime valid_from &#34;Inclusive business-effective start.&#34;
+    datetime valid_to &#34;Exclusive business-effective end.&#34;
+    datetime recorded_from &#34;Inclusive transaction-time start.&#34;
+    datetime recorded_to &#34;Exclusive transaction-time end.&#34;
+    datetime announcement_published_at &#34;Time the announcement was published by its source.&#34;
+    datetime announcement_received_at &#34;Time the enterprise received the announcement.&#34;
+    datetime approved_at &#34;Approval time where applicable.&#34;
+  }
+  index_methodology_application {
+    string methodology_application_id PK &#34;Stable identifier for this applicability assignment.&#34;
+    string index_id UK &#34;Index governed by this methodology version.&#34;
+    string methodology_version_id UK &#34;Applicable business methodology version.&#34;
+    datetime valid_from UK &#34;Inclusive business-effective start.&#34;
+    datetime valid_to &#34;Exclusive business-effective end.&#34;
+    datetime recorded_from &#34;Inclusive transaction-time start.&#34;
+    datetime recorded_to &#34;Exclusive transaction-time end.&#34;
+  }</pre>
+  </div>
+</div>
+<h2 id="composition-and-constituents">Composition and Constituents</h2>
+<h3 id="business-concepts_2">Business concepts</h3>
+<div class="diagram-panel" data-diagram-panel="composition-and-constituents-concepts" role="group" aria-label="Composition and Constituents business concepts">
+  <div class="diagram-toolbar" role="toolbar" aria-label="Composition and Constituents business concepts controls">
+    <button class="diagram-control" type="button" data-diagram-action="zoom-in" aria-label="Zoom in" title="Zoom in">+</button>
+    <button class="diagram-control" type="button" data-diagram-action="zoom-out" aria-label="Zoom out" title="Zoom out">−</button>
+    <button class="diagram-control" type="button" data-diagram-action="reset" aria-label="Reset diagram view" title="Reset diagram view">Reset</button>
+    <button class="diagram-control" type="button" data-diagram-action="fullscreen" aria-label="Open diagram full screen" title="Open diagram full screen">Full screen</button>
+  </div>
+  <div class="diagram-viewport">
+    <pre class="mermaid" data-diagram-source>flowchart LR
+  n_index_composition[&#34;Index Composition&#34;]
+  n_index_constituent[&#34;Index Constituent&#34;]
+  n_constituent_eligibility[&#34;Constituent Eligibility&#34;]
+  n_index[&#34;Index&#34;]
+  n_financial_instrument[&#34;Financial Instrument&#34;]
+  n_index --&gt;|&#34;comprises compositions&#34;| n_index_composition
+  n_index_composition --&gt;|&#34;comprises constituents&#34;| n_index_constituent
+  n_index_constituent --&gt;|&#34;specifies instrument&#34;| n_financial_instrument
+  n_constituent_eligibility --&gt;|&#34;assesses eligibility for&#34;| n_index
+  n_constituent_eligibility --&gt;|&#34;assesses instrument&#34;| n_financial_instrument
+  classDef composition_and_constituents fill:#DDF2E5,stroke:#DDF2E5,color:#172033
+  classDef context fill:#F1F5F9,stroke:#64748B,color:#334155
+  class n_index_composition composition_and_constituents
+  class n_index_constituent composition_and_constituents
+  class n_constituent_eligibility composition_and_constituents
+  class n_index context
+  class n_financial_instrument context
+  click n_index_composition href &#34;../concepts/index-composition/&#34; &#34;Open Index Composition&#34;
+  click n_index_constituent href &#34;../concepts/index-constituent/&#34; &#34;Open Index Constituent&#34;
+  click n_constituent_eligibility href &#34;../concepts/constituent-eligibility/&#34; &#34;Open Constituent Eligibility&#34;
+  click n_index href &#34;../concepts/index/&#34; &#34;Open Index&#34;
+  click n_financial_instrument href &#34;../concepts/financial-instrument/&#34; &#34;Open Financial Instrument&#34;</pre>
+  </div>
+</div>
+
+<h3 id="logical-entities-and-keys_2">Logical entities and keys</h3>
+<div class="diagram-panel" data-diagram-panel="composition-and-constituents-logical-entities" role="group" aria-label="Composition and Constituents logical entities and keys">
+  <div class="diagram-toolbar" role="toolbar" aria-label="Composition and Constituents logical entities and keys controls">
+    <button class="diagram-control" type="button" data-diagram-action="zoom-in" aria-label="Zoom in" title="Zoom in">+</button>
+    <button class="diagram-control" type="button" data-diagram-action="zoom-out" aria-label="Zoom out" title="Zoom out">−</button>
+    <button class="diagram-control" type="button" data-diagram-action="reset" aria-label="Reset diagram view" title="Reset diagram view">Reset</button>
+    <button class="diagram-control" type="button" data-diagram-action="fullscreen" aria-label="Open diagram full screen" title="Open diagram full screen">Full screen</button>
+  </div>
+  <div class="diagram-viewport">
+    <pre class="mermaid" data-diagram-source>erDiagram
+  index_constituent }o--|| index_composition_version : &#34;composition_version_id&#34;
+  index_constituent }o--|| constituent_eligibility_assessment : &#34;eligibility_assessment_id&#34;
+  constituent_eligibility_assessment {
+    string eligibility_assessment_id PK &#34;Stable identifier for this eligibility assessment.&#34;
+    string index_id FK &#34;Index for which eligibility is assessed.&#34;
+    string financial_instrument_id FK &#34;Instrument being assessed.&#34;
+    string methodology_version_id FK &#34;Methodology version applied.&#34;
+    string outcome &#34;Governed eligibility outcome; values remain to be approved.&#34;
+    datetime assessed_at &#34;Time the assessment was performed.&#34;
+    datetime valid_from &#34;Inclusive period for which the outcome applies.&#34;
+    datetime valid_to &#34;Exclusive period end.&#34;
+    datetime recorded_from &#34;Inclusive transaction-time start.&#34;
+    datetime recorded_to &#34;Exclusive transaction-time end.&#34;
+    string assessment_reason &#34;Human-readable rationale or governed reason reference.&#34;
+  }
+  index_composition_version {
+    string composition_version_id PK &#34;Stable business-effective version identity, retained across transaction-time corrections.&#34;
+    string index_id FK &#34;Persistent Index identity; Index identity is sufficient for the composition domain.&#34;
+    string business_version_label &#34;Business version label, distinct from ontology versions.&#34;
+    string composition_basis &#34;Composition state&#34;
+    string methodology_version_id FK &#34;Methodology version where applicable.&#34;
+    string lifecycle_status &#34;Draft, approved, superseded or other approved business state; vocabulary remains to be approved.&#34;
+    datetime valid_from &#34;Inclusive business-effective start, including future-effective starts.&#34;
+    datetime valid_to &#34;Exclusive business-effective end.&#34;
+    datetime recorded_from &#34;Inclusive transaction-time start.&#34;
+    datetime recorded_to &#34;Exclusive transaction-time end.&#34;
+    datetime announcement_published_at &#34;Time the announcement was published by its source.&#34;
+    datetime announcement_received_at &#34;Time the enterprise received the announcement.&#34;
+    datetime approved_at &#34;Approval time where applicable.&#34;
+    string change_reason &#34;Reason for creating this composition version.&#34;
+  }
+  index_constituent {
+    string composition_version_id PK &#34;Business-effective composition version containing the constituent; also the parent of its inherited valid-time interval.&#34;
+    string financial_instrument_id PK &#34;Financial Instrument participating in the composition.&#34;
+    string eligibility_assessment_id FK &#34;Eligibility assessment supporting selection where applicable.&#34;
+    decimal target_weight &#34;Draft prescribed target proportion under an approval-required denominator, normalization, precision and rounding rule; not an observed weight.&#34;
+    decimal prescribed_calculation_quantity &#34;Draft prescribed input quantity used by the methodology; unit and basis remain to be approved.&#34;
+    string quantity_unit &#34;Unit or basis for the prescribed calculation quantity.&#34;
+    datetime recorded_from &#34;Inclusive transaction-time start.&#34;
+    datetime recorded_to &#34;Exclusive transaction-time end.&#34;
+  }</pre>
+  </div>
+</div>
+<h2 id="valuation-and-measures">Valuation and Measures</h2>
+<h3 id="business-concepts_3">Business concepts</h3>
+<div class="diagram-panel" data-diagram-panel="valuation-and-measures-concepts" role="group" aria-label="Valuation and Measures business concepts">
+  <div class="diagram-toolbar" role="toolbar" aria-label="Valuation and Measures business concepts controls">
+    <button class="diagram-control" type="button" data-diagram-action="zoom-in" aria-label="Zoom in" title="Zoom in">+</button>
+    <button class="diagram-control" type="button" data-diagram-action="zoom-out" aria-label="Zoom out" title="Zoom out">−</button>
+    <button class="diagram-control" type="button" data-diagram-action="reset" aria-label="Reset diagram view" title="Reset diagram view">Reset</button>
+    <button class="diagram-control" type="button" data-diagram-action="fullscreen" aria-label="Open diagram full screen" title="Open diagram full screen">Full screen</button>
+  </div>
+  <div class="diagram-viewport">
+    <pre class="mermaid" data-diagram-source>flowchart LR
+  n_index_valuation[&#34;Index Valuation&#34;]
+  n_index_constituent_valuation[&#34;Index Constituent Valuation&#34;]
+  n_index[&#34;Index&#34;]
+  n_index_constituent[&#34;Index Constituent&#34;]
+  n_financial_instrument[&#34;Financial Instrument&#34;]
+  n_currency[&#34;Currency&#34;]
+  n_index_constituent --&gt;|&#34;specifies instrument&#34;| n_financial_instrument
+  n_index_valuation --&gt;|&#34;values index&#34;| n_index
+  n_index_valuation --&gt;|&#34;comprises constituent valuations&#34;| n_index_constituent_valuation
+  n_index_constituent_valuation --&gt;|&#34;values constituent&#34;| n_index_constituent
+  n_index_constituent_valuation --&gt;|&#34;is expressed in currency&#34;| n_currency
+  n_index_valuation --&gt;|&#34;is expressed in currency&#34;| n_currency
+  n_financial_instrument --&gt;|&#34;is denominated in currency&#34;| n_currency
+  classDef valuation_and_measures fill:#FFF0D5,stroke:#FFF0D5,color:#172033
+  classDef context fill:#F1F5F9,stroke:#64748B,color:#334155
+  class n_index_valuation valuation_and_measures
+  class n_index_constituent_valuation valuation_and_measures
+  class n_index context
+  class n_index_constituent context
+  class n_financial_instrument context
+  class n_currency context
+  click n_index_valuation href &#34;../concepts/index-valuation/&#34; &#34;Open Index Valuation&#34;
+  click n_index_constituent_valuation href &#34;../concepts/index-constituent-valuation/&#34; &#34;Open Index Constituent Valuation&#34;
+  click n_index href &#34;../concepts/index/&#34; &#34;Open Index&#34;
+  click n_index_constituent href &#34;../concepts/index-constituent/&#34; &#34;Open Index Constituent&#34;
+  click n_financial_instrument href &#34;../concepts/financial-instrument/&#34; &#34;Open Financial Instrument&#34;
+  click n_currency href &#34;../concepts/currency/&#34; &#34;Open Currency&#34;</pre>
+  </div>
+</div>
+
+<h3 id="logical-entities-and-keys_3">Logical entities and keys</h3>
+<div class="diagram-panel" data-diagram-panel="valuation-and-measures-logical-entities" role="group" aria-label="Valuation and Measures logical entities and keys">
+  <div class="diagram-toolbar" role="toolbar" aria-label="Valuation and Measures logical entities and keys controls">
+    <button class="diagram-control" type="button" data-diagram-action="zoom-in" aria-label="Zoom in" title="Zoom in">+</button>
+    <button class="diagram-control" type="button" data-diagram-action="zoom-out" aria-label="Zoom out" title="Zoom out">−</button>
+    <button class="diagram-control" type="button" data-diagram-action="reset" aria-label="Reset diagram view" title="Reset diagram view">Reset</button>
+    <button class="diagram-control" type="button" data-diagram-action="fullscreen" aria-label="Open diagram full screen" title="Open diagram full screen">Full screen</button>
+  </div>
+  <div class="diagram-viewport">
+    <pre class="mermaid" data-diagram-source>erDiagram
+  index_constituent_valuation }o--|| index_valuation : &#34;index_valuation_id&#34;
+  index_valuation {
+    string index_valuation_id PK &#34;Stable identifier for this Index Valuation.&#34;
+    string index_id FK &#34;Index valued.&#34;
+    string composition_version_id FK &#34;Composition version used where applicable.&#34;
+    string methodology_version_id FK &#34;Methodology version applied where applicable.&#34;
+    datetime valuation_at &#34;Valuation point, distinct from record time.&#34;
+    string value_measure &#34;Name of the governed index value measure; vocabulary remains to be approved.&#34;
+    decimal index_value &#34;Calculated index value.&#34;
+    string valuation_currency_id FK &#34;Currency of the reported index value where applicable.&#34;
+    string calculation_methodology_reference &#34;Calculation procedure or approved methodology reference used for this valuation.&#34;
+    string calculation_provenance &#34;Traceable source and calculation lineage for this valuation.&#34;
+    datetime recorded_from &#34;Inclusive time this valuation version was recorded.&#34;
+    datetime recorded_to &#34;Exclusive transaction-time end.&#34;
+  }
+  index_constituent_valuation {
+    string index_valuation_id PK &#34;Index Valuation containing this record.&#34;
+    string composition_version_id PK &#34;Composition version part of the constituent business key.&#34;
+    string financial_instrument_id PK &#34;Financial Instrument in the constituent business key.&#34;
+    string price_source &#34;Source identifier for the observed price; source identity and authority remain to be approved.&#34;
+    string price_basis &#34;Basis or condition of the observed price; vocabulary remains to be approved.&#34;
+    datetime price_at &#34;Time represented by the price, distinct from its receipt or valuation time.&#34;
+    decimal market_price &#34;Observed market price in price_currency_id under price_basis.&#34;
+    string price_currency_id FK &#34;Currency of market price.&#34;
+    string valuation_currency_id FK &#34;Currency used to express constituent value and weight inputs where applicable.&#34;
+    decimal exchange_rate &#34;Rate converting price currency to valuation currency where applicable.&#34;
+    string exchange_rate_source &#34;Source or governed rate identifier for the conversion.&#34;
+    datetime exchange_rate_at &#34;Time represented by the exchange rate.&#34;
+    decimal observed_quantity &#34;Observed quantity, distinct from the quantity actually used by the calculation.&#34;
+    decimal calculation_quantity_used &#34;Quantity actually used in this valuation calculation; may differ from prescribed or observed quantity.&#34;
+    string calculation_quantity_unit &#34;Unit or basis of calculation_quantity_used.&#34;
+    decimal constituent_market_value &#34;Calculated constituent monetary value in valuation_currency_id.&#34;
+    decimal observed_weight &#34;Draft observed constituent proportion under an approval-required denominator, valuation point, normalization, precision and rounding rule; distinct from target_weight.&#34;
+    string calculation_methodology_reference &#34;Calculation procedure or approved methodology reference used for these facts.&#34;
+    string calculation_provenance &#34;Traceable input, source and calculation lineage.&#34;
+    datetime recorded_from &#34;Inclusive time this valuation record was recorded.&#34;
+    datetime recorded_to &#34;Exclusive transaction-time end.&#34;
+  }</pre>
+  </div>
+</div>
+<h2 id="financial-reference-data">Financial Reference Data</h2>
+<h3 id="business-concepts_4">Business concepts</h3>
+<div class="diagram-panel" data-diagram-panel="financial-reference-data-concepts" role="group" aria-label="Financial Reference Data business concepts">
+  <div class="diagram-toolbar" role="toolbar" aria-label="Financial Reference Data business concepts controls">
+    <button class="diagram-control" type="button" data-diagram-action="zoom-in" aria-label="Zoom in" title="Zoom in">+</button>
+    <button class="diagram-control" type="button" data-diagram-action="zoom-out" aria-label="Zoom out" title="Zoom out">−</button>
+    <button class="diagram-control" type="button" data-diagram-action="reset" aria-label="Reset diagram view" title="Reset diagram view">Reset</button>
+    <button class="diagram-control" type="button" data-diagram-action="fullscreen" aria-label="Open diagram full screen" title="Open diagram full screen">Full screen</button>
+  </div>
+  <div class="diagram-viewport">
+    <pre class="mermaid" data-diagram-source>flowchart LR
+  n_financial_instrument[&#34;Financial Instrument&#34;]
+  n_currency[&#34;Currency&#34;]
+  n_market[&#34;Market&#34;]
+  n_trading_venue[&#34;Trading Venue&#34;]
+  n_financial_instrument --&gt;|&#34;is denominated in currency&#34;| n_currency
+  n_financial_instrument --&gt;|&#34;may be traded on&#34;| n_trading_venue
+  n_trading_venue --&gt;|&#34;operates in market&#34;| n_market
+  classDef financial_reference_data fill:#DDF1F2,stroke:#DDF1F2,color:#172033
+  classDef context fill:#F1F5F9,stroke:#64748B,color:#334155
+  class n_financial_instrument financial_reference_data
+  class n_currency financial_reference_data
+  class n_market financial_reference_data
+  class n_trading_venue financial_reference_data
+  click n_financial_instrument href &#34;../concepts/financial-instrument/&#34; &#34;Open Financial Instrument&#34;
+  click n_currency href &#34;../concepts/currency/&#34; &#34;Open Currency&#34;
+  click n_market href &#34;../concepts/market/&#34; &#34;Open Market&#34;
+  click n_trading_venue href &#34;../concepts/trading-venue/&#34; &#34;Open Trading Venue&#34;</pre>
+  </div>
+</div>
+
+<h3 id="logical-entities-and-keys_4">Logical entities and keys</h3>
+<div class="diagram-panel" data-diagram-panel="financial-reference-data-logical-entities" role="group" aria-label="Financial Reference Data logical entities and keys">
+  <div class="diagram-toolbar" role="toolbar" aria-label="Financial Reference Data logical entities and keys controls">
+    <button class="diagram-control" type="button" data-diagram-action="zoom-in" aria-label="Zoom in" title="Zoom in">+</button>
+    <button class="diagram-control" type="button" data-diagram-action="zoom-out" aria-label="Zoom out" title="Zoom out">−</button>
+    <button class="diagram-control" type="button" data-diagram-action="reset" aria-label="Reset diagram view" title="Reset diagram view">Reset</button>
+    <button class="diagram-control" type="button" data-diagram-action="fullscreen" aria-label="Open diagram full screen" title="Open diagram full screen">Full screen</button>
+  </div>
+  <div class="diagram-viewport">
+    <pre class="mermaid" data-diagram-source>erDiagram
+  financial_instrument_identifier }o--|| financial_instrument : &#34;financial_instrument_id&#34;
+  financial_instrument_definition_version }o--|| financial_instrument : &#34;financial_instrument_id&#34;
+  financial_instrument_definition_version }o--|| currency : &#34;currency_id&#34;
+  instrument_trading_venue }o--|| financial_instrument : &#34;financial_instrument_id&#34;
+  instrument_trading_venue }o--|| trading_venue : &#34;trading_venue_id&#34;
+  trading_venue }o--|| market : &#34;market_id&#34;
+  financial_instrument {
+    string financial_instrument_id PK &#34;Stable enterprise Financial Instrument identifier.&#34;
+  }
+  financial_instrument_identifier {
+    string instrument_identifier_id PK &#34;Stable identifier for this identifier assignment.&#34;
+    string financial_instrument_id UK &#34;Identified Financial Instrument.&#34;
+    string identifier_scheme UK &#34;Identifier scheme or namespace.&#34;
+    string identifier_value UK &#34;Identifier value within its scheme.&#34;
+    string identifier_issuer &#34;Issuer or authoritative source where applicable.&#34;
+    datetime valid_from UK &#34;Inclusive identifier-validity start.&#34;
+    datetime valid_to &#34;Exclusive identifier-validity end.&#34;
+    datetime recorded_from &#34;Inclusive transaction-time start.&#34;
+    datetime recorded_to &#34;Exclusive transaction-time end.&#34;
+  }
+  financial_instrument_definition_version {
+    string instrument_definition_version_id PK &#34;Stable identifier for this instrument definition version.&#34;
+    string financial_instrument_id FK &#34;Persistent Financial Instrument identity.&#34;
+    string instrument_name &#34;Business name applicable to this version.&#34;
+    string currency_id FK &#34;Denomination Currency where applicable.&#34;
+    datetime valid_from &#34;Inclusive business-effective start.&#34;
+    datetime valid_to &#34;Exclusive business-effective end.&#34;
+    datetime recorded_from &#34;Inclusive transaction-time start.&#34;
+    datetime recorded_to &#34;Exclusive transaction-time end.&#34;
+  }
+  currency {
+    string currency_id PK &#34;Stable enterprise Currency identifier.&#34;
+    string currency_code &#34;Currency code under a governed scheme; scheme remains to be approved.&#34;
+  }
+  market {
+    string market_id PK &#34;Stable enterprise Market identifier.&#34;
+  }
+  trading_venue {
+    string trading_venue_id PK &#34;Stable enterprise Trading Venue identifier.&#34;
+    string market_id FK &#34;Market context where applicable.&#34;
+  }
+  instrument_trading_venue {
+    string instrument_venue_relationship_id PK &#34;Stable identifier for this instrument-to-venue relationship.&#34;
+    string financial_instrument_id UK &#34;Financial Instrument traded at the venue.&#34;
+    string trading_venue_id UK &#34;Trading Venue where the instrument may be traded.&#34;
+    datetime valid_from UK &#34;Inclusive business-effective start.&#34;
+    datetime valid_to &#34;Exclusive business-effective end.&#34;
+    datetime recorded_from &#34;Inclusive transaction-time start.&#34;
+    datetime recorded_to &#34;Exclusive transaction-time end.&#34;
+  }</pre>
+  </div>
+</div>
+<h2 id="index-events">Index Events</h2>
+<h3 id="business-concepts_5">Business concepts</h3>
+<div class="diagram-panel" data-diagram-panel="index-events-concepts" role="group" aria-label="Index Events business concepts">
+  <div class="diagram-toolbar" role="toolbar" aria-label="Index Events business concepts controls">
+    <button class="diagram-control" type="button" data-diagram-action="zoom-in" aria-label="Zoom in" title="Zoom in">+</button>
+    <button class="diagram-control" type="button" data-diagram-action="zoom-out" aria-label="Zoom out" title="Zoom out">−</button>
+    <button class="diagram-control" type="button" data-diagram-action="reset" aria-label="Reset diagram view" title="Reset diagram view">Reset</button>
+    <button class="diagram-control" type="button" data-diagram-action="fullscreen" aria-label="Open diagram full screen" title="Open diagram full screen">Full screen</button>
+  </div>
+  <div class="diagram-viewport">
+    <pre class="mermaid" data-diagram-source>flowchart LR
+  n_rebalancing[&#34;Rebalancing&#34;]
+  n_reconstitution[&#34;Reconstitution&#34;]
+  n_corporate_action[&#34;Corporate Action&#34;]
+  n_index[&#34;Index&#34;]
+  n_rebalancing --&gt;|&#34;applies to index&#34;| n_index
+  n_reconstitution --&gt;|&#34;applies to index&#34;| n_index
+  n_corporate_action --&gt;|&#34;may affect index&#34;| n_index
+  classDef index_events fill:#F7E0E2,stroke:#F7E0E2,color:#172033
+  classDef context fill:#F1F5F9,stroke:#64748B,color:#334155
+  class n_rebalancing index_events
+  class n_reconstitution index_events
+  class n_corporate_action index_events
+  class n_index context
+  click n_rebalancing href &#34;../concepts/rebalancing/&#34; &#34;Open Rebalancing&#34;
+  click n_reconstitution href &#34;../concepts/reconstitution/&#34; &#34;Open Reconstitution&#34;
+  click n_corporate_action href &#34;../concepts/corporate-action/&#34; &#34;Open Corporate Action&#34;
+  click n_index href &#34;../concepts/index/&#34; &#34;Open Index&#34;</pre>
+  </div>
+</div>
+
+<h3 id="logical-entities-and-keys_5">Logical entities and keys</h3>
+<div class="diagram-panel" data-diagram-panel="index-events-logical-entities" role="group" aria-label="Index Events logical entities and keys">
+  <div class="diagram-toolbar" role="toolbar" aria-label="Index Events logical entities and keys controls">
+    <button class="diagram-control" type="button" data-diagram-action="zoom-in" aria-label="Zoom in" title="Zoom in">+</button>
+    <button class="diagram-control" type="button" data-diagram-action="zoom-out" aria-label="Zoom out" title="Zoom out">−</button>
+    <button class="diagram-control" type="button" data-diagram-action="reset" aria-label="Reset diagram view" title="Reset diagram view">Reset</button>
+    <button class="diagram-control" type="button" data-diagram-action="fullscreen" aria-label="Open diagram full screen" title="Open diagram full screen">Full screen</button>
+  </div>
+  <div class="diagram-viewport">
+    <pre class="mermaid" data-diagram-source>erDiagram
+  corporate_action_instrument }o--|| corporate_action : &#34;corporate_action_id&#34;
+  rebalancing {
+    string rebalancing_id PK &#34;Stable identifier for the event.&#34;
+    string index_id FK &#34;Index to which the event applies.&#34;
+    string resulting_composition_version_id FK &#34;Prescribed composition version produced where applicable.&#34;
+    datetime announcement_published_at &#34;Time the announcement was published by its source.&#34;
+    datetime announcement_received_at &#34;Time the enterprise received the announcement.&#34;
+    datetime approved_at &#34;Approval time where applicable.&#34;
+    datetime effective_at &#34;Business-effective event time where applicable.&#34;
+    datetime recorded_from &#34;Inclusive transaction-time start.&#34;
+    datetime recorded_to &#34;Exclusive transaction-time end.&#34;
+  }
+  reconstitution {
+    string reconstitution_id PK &#34;Stable identifier for the event.&#34;
+    string index_id FK &#34;Index to which the event applies.&#34;
+    string resulting_composition_version_id FK &#34;Prescribed composition version produced where applicable.&#34;
+    datetime announcement_published_at &#34;Time the announcement was published by its source.&#34;
+    datetime announcement_received_at &#34;Time the enterprise received the announcement.&#34;
+    datetime approved_at &#34;Approval time where applicable.&#34;
+    datetime effective_at &#34;Business-effective event time where applicable.&#34;
+    datetime recorded_from &#34;Inclusive transaction-time start.&#34;
+    datetime recorded_to &#34;Exclusive transaction-time end.&#34;
+  }
+  corporate_action {
+    string corporate_action_id PK &#34;Stable enterprise identifier for the event.&#34;
+    string event_type &#34;Corporate Action classification; controlled vocabulary remains to be approved.&#34;
+    datetime announcement_published_at &#34;Time the source published the announcement.&#34;
+    datetime announcement_received_at &#34;Time the enterprise received the announcement.&#34;
+    datetime effective_at &#34;Business-effective event time where applicable.&#34;
+    datetime approved_at &#34;Approval time for the relevant decision where applicable.&#34;
+    datetime recorded_from &#34;Inclusive transaction-time start.&#34;
+    datetime recorded_to &#34;Exclusive transaction-time end.&#34;
+  }
+  corporate_action_instrument {
+    string corporate_action_instrument_id PK &#34;Stable identifier for the event-to-instrument participation.&#34;
+    string corporate_action_id FK &#34;Corporate Action event.&#34;
+    string financial_instrument_id FK &#34;Affected Financial Instrument.&#34;
+    string instrument_effect_role &#34;Instrument&#39;s role in the event; vocabulary remains to be approved.&#34;
+  }</pre>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.sections", "navigation.top", "search.highlight", "search.suggest"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../assets/javascripts/diagram-controls.js"></script>
+      
+    
+  </body>
+</html>
